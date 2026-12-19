@@ -1,0 +1,52 @@
+{
+  "name": "rbviv-vscode-mcp-compliance-auditor",
+  "displayName": "EAA, WCAG 2.2, EU AI Act & AI-Checkout Storefront Auditor",
+  "description": "Audit JSX/HTML/Liquid/PHP templates for WCAG 2.2 AA, EU EAA, EU AI Act Art. 50 & /.well-known/ucp AI-Checkout leaks in <1s with 1-click ready-to-paste diffs.",
+  "version": "2.3.0",
+  "publisher": "rbviv-systems",
+  "license": "MIT",
+  "icon": "media/icon-128.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Testing",
+    "Other"
+  ],
+  "keywords": [
+    "wcag-2-2",
+    "european-accessibility-act",
+    "eu-ai-act",
+    "ucp",
+    "ai-checkout",
+    "json-ld",
+    "accessibility",
+    "mcp"
+  ],
+  "activationEvents": [
+    "onCommand:rbvivAuditor.openScorecard",
+    "onCommand:rbvivAuditor.trySampleAudit",
+    "onCommand:rbvivAuditor.scanWorkspace"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "rbvivAuditor.openScorecard",
+        "title": "RBVIV Auditor: Open Interactive Compliance & AI-Checkout Scorecard"
+      },
+      {
+        "command": "rbvivAuditor.trySampleAudit",
+        "title": "RBVIV Auditor: Try Instant Sample Storefront Audit (<1s)"
+      },
+      {
+        "command": "rbvivAuditor.scanWorkspace",
+        "title": "RBVIV Auditor: Scan Active Workspace / File"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/auditor.test.js"
+  }
+}
