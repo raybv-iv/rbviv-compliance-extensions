@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rbviv-edgar-fda-x402": {
+      "type": "http",
+      "url": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp",
+      "headers": {
+        "Accept": "application/json, text/event-stream"
+      }
+    }
+  }
+}
