@@ -1,0 +1,24 @@
+{
+  "name": "rbviv-edgar-fda-x402",
+  "version": "6.5.0",
+  "description": "Zero-secret Gemini CLI thin customer extension connecting remotely to RBVIV Systems SEC EDGAR / FDA 510(k) x402 MCP and Apify PPE Storefront.",
+  "author": {
+    "name": "RBVIV Systems",
+    "email": "ops@rbviv-x402.workers.dev",
+    "url": "https://apify.com/rbviv-systems"
+  },
+  "license": "MIT",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "rbviv-edgar-fda-x402": {
+      "httpUrl": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp",
+      "trust": false,
+      "description": "Remote Cloudflare Worker MCP 2025-11-25 endpoint (free discovery tier + Base USDC x402 $0.015/call)."
+    }
+  },
+  "links": {
+    "mcpEndpoint": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp",
+    "apifyStorefront": "https://apify.com/rbviv-systems",
+    "support": "mailto:ops@rbviv-x402.workers.dev"
+  }
+}
