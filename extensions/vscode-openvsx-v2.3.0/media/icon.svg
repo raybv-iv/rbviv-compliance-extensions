@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="RBVIV Systems V-Prism Emblem">
+  <rect x="0" y="0" width="1024" height="1024" rx="184" fill="#0B101B"/>
+  <rect x="12" y="12" width="1000" height="1000" rx="174" fill="none" stroke="#1E293B" stroke-width="16"/>
+  <!-- Outer Steel-White V-Wings -->
+  <polygon points="133,184 307,184 512,737 512,901" fill="#F1F5F9"/>
+  <polygon points="891,184 717,184 512,737 512,901" fill="#DAE4F0"/>
+  <!-- Inner Electric-Blue Facets -->
+  <polygon points="307,184 399,246 512,584 512,747" fill="#2563EB"/>
+  <polygon points="717,184 625,246 512,584 512,747" fill="#0284C7"/>
+  <!-- Floating Cyan Center Diamond centered at (0.50, 0.36) -> (512, 368.64) -->
+  <polygon points="512,235.52 624.64,368.64 512,501.76 399.36,368.64" fill="#38BDF8"/>
+</svg>
