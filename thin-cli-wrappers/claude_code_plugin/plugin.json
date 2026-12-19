@@ -1,0 +1,14 @@
+{
+  "name": "rbviv-edgar-fda-intelligence",
+  "version": "6.5.0",
+  "description": "Zero-secret Claude Code thin customer plugin for RBVIV Systems SEC EDGAR, FDA 510(k)/MAUDE, and Apify PPE B2B feeds.",
+  "publisher": "RBVIV Systems",
+  "contact": "ops@rbviv-x402.workers.dev",
+  "homepage": "https://apify.com/rbviv-systems",
+  "license": "MIT",
+  "mcpConfig": ".mcp.json",
+  "endpoints": {
+    "remoteMcp": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp",
+    "apifyProfile": "https://apify.com/rbviv-systems"
+  }
+}
