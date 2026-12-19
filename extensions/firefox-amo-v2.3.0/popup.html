@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RBVIV EAA, WCAG 2.2 &amp; AI-Checkout Auditor v2.3.0</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon-48.png" alt="RBVIV V-Prism Emblem" width="32" height="32" class="brand-icon" />
+      <div>
+        <h1>RBVIV Storefront Auditor <span class="ver">v2.3.0</span></h1>
+        <p class="subtitle">EU EAA &bull; WCAG 2.2 AA &bull; EU AI Act &bull; UCP/ACP Checkout</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="action-bar" aria-label="Audit Actions">
+    <button id="btn-scan-active" type="button" class="btn btn-primary">
+      Scan Active Page
+    </button>
+    <button id="btn-sample-audit" type="button" class="btn btn-emerald">
+      Try Instant Sample Storefront Audit
+    </button>
+  </section>
+
+  <section class="quota-bar" aria-label="Free Preview Usage">
+    <div class="quota-row">
+      <span id="quota-label">Free Preview: 0 of 3 Local Audits Used</span>
+      <span class="quota-note">Sample demo always free</span>
+    </div>
+    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" id="quota-progress">
+      <div class="progress-fill" id="quota-fill" style="width: 10%;"></div>
+    </div>
+  </section>
+
+  <main id="scorecard-container" class="scorecard">
+    <div class="score-hero">
+      <div class="grade-box" id="grade-box">
+        <span id="score-grade">D+</span>
+      </div>
+      <div class="score-meta">
+        <div class="score-num" id="score-numeric">58 / 100 Readiness</div>
+        <div class="risk-line" id="statutory-risk">$25,000 - $110,000 / yr EU EAA &amp; ADA exposure</div>
+        <div class="leak-line" id="revenue-leak">18.4% estimated AI-agent checkout cart drop</div>
+        <div class="counts-line" id="pass-fail-counts">4 Blockers &bull; 11 Passed Checks &bull; 42ms</div>
+      </div>
+    </div>
+
+    <nav class="filter-pills" aria-label="Severity and Category Filters">
+      <button type="button" class="pill active" data-filter="ALL">All</button>
+      <button type="button" class="pill" data-filter="Critical">Critical</button>
+      <button type="button" class="pill" data-filter="AI-Checkout UCP/ACP">AI-Checkout UCP/ACP</button>
+      <button type="button" class="pill" data-filter="WCAG 2.2 AA">WCAG 2.2 AA</button>
+      <button type="button" class="pill" data-filter="EU AI Act">EU AI Act</button>
+    </nav>
+
+    <div class="copy-all-row">
+      <button id="btn-copy-all-fixes" type="button" class="btn btn-copy-all">
+        Copy Ready-to-Paste Fix (All Active Patches)
+      </button>
+    </div>
+
+    <section id="findings-list" class="findings-list" aria-live="polite"></section>
+  </main>
+
+  <section class="pro-unlock" id="pro-unlock-panel" aria-label="Unlock Unlimited Site-Wide and CI/CD Audits">
+    <h2>Unlock Unlimited Site-Wide &amp; CI/CD Audits</h2>
+    <p>Move beyond single-tab checks with full-catalog crawls, CI/CD gates, or done-for-you engineering PRs:</p>
+    <div class="cta-grid">
+      <a href="https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor" target="_blank" rel="noopener noreferrer" class="cta-card">
+        <strong>Apify Store Batch Crawl</strong>
+        <span>$0.025/page full-sitemap EAA + UCP audit</span>
+      </a>
+      <a href="https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp" target="_blank" rel="noopener noreferrer" class="cta-card">
+        <strong>Live Base USDC x402 MCP API</strong>
+        <span>$0.015/call zero-signup CI/CD verification</span>
+      </a>
+      <a href="https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html" target="_blank" rel="noopener noreferrer" class="cta-card">
+        <strong>Free Readiness &amp; Fee Calculator</strong>
+        <span>Interactive statutory exposure &amp; UCP checker</span>
+      </a>
+      <a href="mailto:ops@rbviv-x402.workers.dev?subject=Turnkey%20Storefront%20Remediation" class="cta-card">
+        <strong>Turnkey B2B Remediation</strong>
+        <span>Fixed-fee Shopify, Next.js &amp; WP code PRs</span>
+      </a>
+    </div>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="assertive" hidden>
+    Copied ready-to-paste fix to clipboard!
+  </div>
+
+  <script src="sample_audit.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
