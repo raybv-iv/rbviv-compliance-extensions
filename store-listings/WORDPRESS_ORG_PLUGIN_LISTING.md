@@ -1,4 +1,4 @@
-# WordPress.org Plugin Directory (WooCommerce & Block Themes) — Official v2.3.0 Store Listing
+# WordPress.org Plugin Directory (WooCommerce & Block Themes) — Official v2.3.1 Store Listing
 
 ## Buyer Headline
 **Turn Your WooCommerce Store Into an EAA-Compliant, AI-Agent-Ready Checkout in Minutes**
@@ -7,7 +7,7 @@
 Instant <1s Graded A-F WCAG 2.2 AA, EU EAA, EU AI Act & /.well-known/ucp WooCommerce audit with 1-click ready-to-paste fixes.
 
 ## Why Merchants, Engineers & Compliance Teams Install on Day One
-Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV EAA, WCAG 2.2 & AI-Checkout Storefront Auditor for WordPress & WooCommerce (`v2.3.0`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
+Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV EAA, WCAG 2.2 & AI-Checkout Storefront Auditor for WordPress & WooCommerce (`v2.3.1`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
 
 - Zero frontend bloat: runs strictly inside `wp-admin` (`manage_options`) using native WordPress HTTP & nonce APIs.
 - Eliminates the #1 cause of AI shopping agent cart abandonment on WooCommerce stores (`Offer` schema + `/.well-known/ucp` discovery).

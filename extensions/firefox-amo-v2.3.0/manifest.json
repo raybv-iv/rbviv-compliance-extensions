@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "EAA, WCAG 2.2 & AI-Checkout Storefront Auditor",
   "short_name": "RBVIV Auditor",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "Instant <1s Graded A-F WCAG 2.2 AA, EU EAA, EU AI Act & /.well-known/ucp AI-Checkout scorecard with 1-click ready-to-paste code fixes.",
   "author": "RBVIV Systems",
   "homepage_url": "https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html",

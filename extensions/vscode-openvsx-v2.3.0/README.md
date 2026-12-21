@@ -1,4 +1,4 @@
-# RBVIV EAA, WCAG 2.2, EU AI Act & AI-Checkout Storefront Auditor (`v2.3.0`)
+# RBVIV EAA, WCAG 2.2, EU AI Act & AI-Checkout Storefront Auditor (`v2.3.1`)
 
 Audit JSX, TSX, HTML, Liquid, Twig, and PHP templates in `<1s` for **WCAG 2.2 AA / EU EAA**, **EU AI Act Art. 50**, and **`/.well-known/ucp` AI-Checkout** revenue leaks — complete with **1-click Ready-to-Paste Fixes**.
 

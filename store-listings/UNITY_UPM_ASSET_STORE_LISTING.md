@@ -1,4 +1,4 @@
-# Unity Asset Store & Unity Package Manager (UPM) — Official v2.3.0 Store Listing
+# Unity Asset Store & Unity Package Manager (UPM) — Official v2.3.1 Store Listing
 
 ## Buyer Headline
 **Ship Accessible, EU EAA & EU AI Act Compliant WebGL, XR & In-App Commerce UI Without Last-Minute Cert Holds**
@@ -7,7 +7,7 @@
 Editor-time <1s WCAG 2.2 AA contrast, focus, EU EAA, EU AI Act Art. 50 & UCP checkout auditor for Unity UI Toolkit & uGUI.
 
 ## Why Merchants, Engineers & Compliance Teams Install on Day One
-Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV UI Accessibility, EU AI Act & Commerce Readiness Auditor for Unity (`v2.3.0`) (`v2.3.0`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
+Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV UI Accessibility, EU AI Act & Commerce Readiness Auditor for Unity (`v2.3.1`) (`v2.3.1`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
 
 - Editor-only diagnostic assembly (`Editor/` asmdef) — adds **0 bytes** to your shipped runtime build.
 - Prevents European Accessibility Act (EN 301 549), CVAA, and EU AI Act Art. 50 disclosure blockers on cross-platform WebGL & console launches.

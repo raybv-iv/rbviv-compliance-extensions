@@ -1,4 +1,4 @@
-# Chrome Web Store — Official v2.3.0 Store Listing
+# Chrome Web Store — Official v2.3.1 Store Listing
 
 ## Buyer Headline
 **Stop Losing AI-Agent Checkouts & EU EAA Compliance — Audit Any Storefront in <1 Second**
@@ -7,7 +7,7 @@
 Audit WCAG 2.2 AA, EU EAA, EU AI Act & /.well-known/ucp AI-Checkout leaks in <1s with 1-click ready-to-paste JSON-LD & ARIA fixes.
 
 ## Why Merchants, Engineers & Compliance Teams Install on Day One
-Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV EAA, WCAG 2.2 & AI-Checkout Storefront Auditor for Google Chrome (`v2.3.0`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
+Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV EAA, WCAG 2.2 & AI-Checkout Storefront Auditor for Google Chrome (`v2.3.1`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
 
 - Manifest V3 service-worker architecture requesting only `activeTab` and `storage` — zero broad `<all_urls>` background host scraping.
 - Quantifies both compliance risk (WCAG 2.2 AA / EN 301 549 + EU AI Act Art. 50) and revenue upside (`/.well-known/ucp` + `Offer` schema).

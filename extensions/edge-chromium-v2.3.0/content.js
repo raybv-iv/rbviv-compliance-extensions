@@ -1,4 +1,4 @@
-// RBVIV Storefront Auditor v2.3.0 — Zero-Data-Retention Local DOM Snapshot Collector
+// RBVIV Storefront Auditor v2.3.1 — Zero-Data-Retention Local DOM Snapshot Collector
 (function () {
   'use strict';
 

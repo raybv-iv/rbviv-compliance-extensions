@@ -1,4 +1,4 @@
-# Atlassian Marketplace (Jira & Confluence — DutyGuard Suite) — Official v2.3.0 Store Listing
+# Atlassian Marketplace (Jira & Confluence — DutyGuard Suite) — Official v2.3.1 Store Listing
 
 ## Buyer Headline
 **Gate Every Jira Release & Confluence Spec With Automated WCAG 2.2 AA, EU EAA & AI-Checkout Evidence**
@@ -7,7 +7,7 @@
 Instant <1s Graded A-F EU EAA, WCAG 2.2 AA, EU AI Act & /.well-known/ucp release scorecard in Jira with 1-click developer fixes.
 
 ## Why Merchants, Engineers & Compliance Teams Install on Day One
-Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV DutyGuard Storefront & AI-Act Release Auditor for Jira & Confluence (`v2.3.0`) (`v2.3.0`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
+Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV DutyGuard Storefront & AI-Act Release Auditor for Jira & Confluence (`v2.3.1`) (`v2.3.1`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
 
 - Built on stateless zero-data-retention architecture so sensitive pre-release tickets remain strictly isolated.
 - Gives Product, Legal, and QA one shared `A–F` release gate with quantified revenue-leak and statutory-risk metrics.

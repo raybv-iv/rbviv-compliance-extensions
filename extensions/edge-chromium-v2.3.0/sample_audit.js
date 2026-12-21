@@ -1,4 +1,4 @@
-// RBVIV Storefront Compliance & AI-Checkout Auditor v2.3.0 — Instant <1s Sample Dataset & Rule Engine
+// RBVIV Storefront Compliance & AI-Checkout Auditor v2.3.1 — Instant <1s Sample Dataset & Rule Engine
 (function (root) {
   'use strict';
 

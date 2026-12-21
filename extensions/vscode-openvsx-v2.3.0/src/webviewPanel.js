@@ -8,7 +8,7 @@ function buildWebviewHtml(initialReport, usedAudits) {
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>RBVIV Compliance & AI-Checkout Scorecard v2.3.0</title>
+  <title>RBVIV Compliance & AI-Checkout Scorecard v2.3.1</title>
   <style>
     body { background: #0B101B; color: #F1F5F9; font-family: system-ui, sans-serif; padding: 18px; }
     .toolbar { display: flex; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }

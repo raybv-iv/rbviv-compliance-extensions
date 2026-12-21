@@ -1,4 +1,4 @@
-# Obsidian Community Plugins — Official v2.3.0 Store Listing
+# Obsidian Community Plugins — Official v2.3.1 Store Listing
 
 ## Buyer Headline
 **Turn Markdown Architecture Notes, Compliance Checklists & Storefront Specs Into Graded EAA / AI-Act Audits**
@@ -7,7 +7,7 @@
 Instant <1s EU EAA, WCAG 2.2 AA, EU AI Act & AI-Checkout readiness scorecard inside Obsidian with 1-click copyable spec blocks.
 
 ## Why Merchants, Engineers & Compliance Teams Install on Day One
-Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV Compliance & AI-Checkout Vault Auditor for Obsidian (`v2.3.0`) (`v2.3.0`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
+Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV Compliance & AI-Checkout Vault Auditor for Obsidian (`v2.3.1`) (`v2.3.1`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
 
 - 100% local-first Markdown vault execution — zero notes ever leave your local filesystem.
 - Ideal for product managers, compliance leads, and boutique agencies tracking multi-client EU EAA & AI Act readiness.

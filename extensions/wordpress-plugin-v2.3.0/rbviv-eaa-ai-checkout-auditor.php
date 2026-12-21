@@ -3,7 +3,7 @@
  * Plugin Name: RBVIV EAA, WCAG 2.2 & AI-Checkout Storefront Auditor
  * Plugin URI:  https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
  * Description: Instant <1s Graded A-F WCAG 2.2 AA, EU EAA, EU AI Act Art. 50 & /.well-known/ucp WooCommerce AI-Checkout scorecard with 1-click ready-to-paste code fixes.
- * Version:     2.3.0
+ * Version:     2.3.1
  * Author:      RBVIV Systems
  * License:     GPL-2.0-or-later
  * Text Domain: rbviv-eaa-ai-checkout-auditor
@@ -45,13 +45,13 @@ class RBVIV_EAA_AI_Checkout_Auditor_Plugin_V230 {
             'rbviv-admin-auditor-css',
             plugin_dir_url( __FILE__ ) . 'assets/admin-auditor.css',
             array(),
-            '2.3.0'
+            '2.3.1'
         );
         wp_enqueue_script(
             'rbviv-admin-auditor-js',
             plugin_dir_url( __FILE__ ) . 'assets/admin-auditor.js',
             array(),
-            '2.3.0',
+            '2.3.1',
             true
         );
         wp_localize_script(
@@ -96,7 +96,7 @@ class RBVIV_EAA_AI_Checkout_Auditor_Plugin_V230 {
         $used = (int) get_option( self::OPTION_USED_AUDITS, 0 );
         ?>
         <div class="wrap rbviv-auditor-wrap">
-            <h1>RBVIV EAA, WCAG 2.2 &amp; AI-Checkout Storefront Auditor <span>v2.3.0</span></h1>
+            <h1>RBVIV EAA, WCAG 2.2 &amp; AI-Checkout Storefront Auditor <span>v2.3.1</span></h1>
             <div class="rbviv-actions">
                 <button type="button" id="rbviv-btn-scan-wp" class="rbviv-btn-primary">Scan Active Page / Workspace</button>
                 <button type="button" id="rbviv-btn-sample-wp" class="rbviv-btn-emerald">Try Instant Sample Storefront Audit</button>

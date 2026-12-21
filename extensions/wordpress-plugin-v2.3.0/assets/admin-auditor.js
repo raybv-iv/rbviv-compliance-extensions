@@ -1,4 +1,4 @@
-// RBVIV WordPress / WooCommerce Storefront Auditor v2.3.0 — Zero Cold Blank Screen UI
+// RBVIV WordPress / WooCommerce Storefront Auditor v2.3.1 — Zero Cold Blank Screen UI
 (function () {
   'use strict';
 

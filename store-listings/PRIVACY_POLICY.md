@@ -1,7 +1,7 @@
-# RBVIV Systems Storefront & IDE Extensions (`v2.3.0`) — Zero-Data-Retention Privacy Policy
+# RBVIV Systems Storefront & IDE Extensions (`v2.3.1`) — Zero-Data-Retention Privacy Policy
 
 **Effective Date:** December 18, 2026
-**Applies To:** RBVIV EAA, WCAG 2.2 & AI-Checkout Storefront Auditor across Chrome Web Store, Firefox AMO, Microsoft Edge Add-ons, VS Code / OpenVSX, WordPress.org, Obsidian, Unity UPM, and Atlassian Marketplace (`v2.3.0`).
+**Applies To:** RBVIV EAA, WCAG 2.2 & AI-Checkout Storefront Auditor across Chrome Web Store, Firefox AMO, Microsoft Edge Add-ons, VS Code / OpenVSX, WordPress.org, Obsidian, Unity UPM, and Atlassian Marketplace (`v2.3.1`).
 
 ## 1. Zero Personal Data & Zero DOM Telemetry Collection
 - **100% Local In-Process Free Scans:** Both **Try Instant Sample Storefront Audit** and **Scan Active Page / Workspace** execute locally inside your browser tab, code editor, or self-hosted WordPress admin session.
@@ -16,7 +16,7 @@ External network calls occur **only** when you explicitly click or invoke an ext
 4. **Turnkey B2B Remediation (`https://github.com/raybv-iv/raybv-iv/issues?subject=Turnkey%20Storefront%20Remediation`):** Standard direct email inquiry initiated by your mail client.
 
 ## 3. Zero Third-Party Trackers, Analytics, or Ad SDKs
-All `v2.3.0` binaries and unpacked packages ship strictly **zero** third-party analytics scripts, advertising pixels, fingerprinting libraries, or background data brokers.
+All `v2.3.1` binaries and unpacked packages ship strictly **zero** third-party analytics scripts, advertising pixels, fingerprinting libraries, or background data brokers.
 
 ## 4. Enterprise Security & Privacy Contact
-Questions, DPA inquiries, or turnkey B2B scope requests: `290066404+raybv-iv@users.noreply.github.com`
+Questions, DPA inquiries, or turnkey B2B scope requests: `https://github.com/raybv-iv/raybv-iv/issues`

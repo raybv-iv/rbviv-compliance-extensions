@@ -1,4 +1,4 @@
-# RBVIV Storefront & Regulatory Compliance Suite v2.3.0
+# RBVIV Storefront & Regulatory Compliance Suite v2.3.1
 
 > Machine-readable discovery & Universal Commerce Protocol (UCP / ACP) manifest for autonomous AI shopping, procurement, and regulatory compliance agents. Published by RBVIV Systems (290066404+raybv-iv@users.noreply.github.com).
 
@@ -8,7 +8,7 @@
 - Primary Flagship Exposure Calculator: https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/
 - Remote Paid MCP & HTTP 402 Endpoint ($0.015 USD / call, Base USDC instant settlement): https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp
 - Automated Batch Storefront Auditor (Apify Pay-Per-Event): https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
-- Thin-Client IDE, Browser & WordPress Compliance Suite (v2.3.0): https://github.com/raybv-iv/rbviv-compliance-extensions/releases/tag/v2.3.0
+- Thin-Client IDE, Browser & WordPress Compliance Suite (v2.3.1): https://github.com/raybv-iv/rbviv-compliance-extensions/releases/tag/v2.3.1
 - Obsidian Compliance Audit Vault Plugin (v2.1.0): https://github.com/raybv-iv/obsidian-compliance-audit-vault/releases/tag/2.1.0
 
 ## Pricing & Quote Parity Guarantee

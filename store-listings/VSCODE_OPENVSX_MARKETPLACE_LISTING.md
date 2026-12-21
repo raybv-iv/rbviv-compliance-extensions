@@ -1,4 +1,4 @@
-# VS Code Marketplace & OpenVSX Registry — Official v2.3.0 Store Listing
+# VS Code Marketplace & OpenVSX Registry — Official v2.3.1 Store Listing
 
 ## Buyer Headline
 **Shift-Left WCAG 2.2 AA, EU EAA & AI-Checkout Linter + Interactive Fix Webview Inside Your IDE**
@@ -7,7 +7,7 @@
 Audit JSX/TSX/HTML/Liquid/PHP for WCAG 2.2 AA, EU EAA, EU AI Act & /.well-known/ucp leaks in <1s with 1-click copyable patches.
 
 ## Why Merchants, Engineers & Compliance Teams Install on Day One
-Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV MCP Compliance & AI-Checkout Auditor (`rbviv-vscode-mcp-compliance-auditor-2.3.0.vsix`) (`v2.3.0`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
+Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV MCP Compliance & AI-Checkout Auditor (`rbviv-vscode-mcp-compliance-auditor-2.3.1.vsix`) (`v2.3.1`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
 
 - Works out of the box in VS Code, Cursor, Windsurf, VSCodium, and Eclipse Theia via OpenVSX.
 - Catches unnamed icon buttons, missing `Offer` currency/stock JSON-LD, absent `/.well-known/ucp` routes, and unlabeled AI chat components before commit.

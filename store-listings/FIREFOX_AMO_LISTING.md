@@ -1,4 +1,4 @@
-# Firefox Add-ons (AMO) — Official v2.3.0 Store Listing
+# Firefox Add-ons (AMO) — Official v2.3.1 Store Listing
 
 ## Buyer Headline
 **Privacy-First WCAG 2.2 AA, EU EAA & AI-Checkout Storefront Auditor with 1-Click Code Diffs**
@@ -7,7 +7,7 @@
 Zero-telemetry WCAG 2.2 AA, EU EAA, EU AI Act & /.well-known/ucp storefront scorecard in <1s with 1-click copyable HTML/JSON fixes.
 
 ## Why Merchants, Engineers & Compliance Teams Install on Day One
-Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV EAA & AI-Checkout Auditor for Mozilla Firefox (`rbviv-eaa-ai-act-auditor-firefox-amo-2.3.0.xpi`) (`v2.3.0`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
+Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV EAA & AI-Checkout Auditor for Mozilla Firefox (`rbviv-eaa-ai-act-auditor-firefox-amo-2.3.1.xpi`) (`v2.3.1`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
 
 - Explicit Firefox AMO `data_collection_permissions: required: ["none"]` manifest declaration — zero telemetry leaves the browser.
 - Built for privacy-conscious EU merchants, agencies, and QA engineers preparing for strict European Accessibility Act enforcement.

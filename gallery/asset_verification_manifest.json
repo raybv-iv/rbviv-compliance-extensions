@@ -1,0 +1,184 @@
+{
+  "icon-16.png": {
+    "width": 16,
+    "height": 16,
+    "diamond_center": [
+      8,
+      6
+    ],
+    "emblem_box": [
+      0,
+      0,
+      16,
+      16
+    ]
+  },
+  "icon-32.png": {
+    "width": 32,
+    "height": 32,
+    "diamond_center": [
+      16,
+      12
+    ],
+    "emblem_box": [
+      0,
+      0,
+      32,
+      32
+    ]
+  },
+  "icon-48.png": {
+    "width": 48,
+    "height": 48,
+    "diamond_center": [
+      24,
+      17
+    ],
+    "emblem_box": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  "icon-128.png": {
+    "width": 128,
+    "height": 128,
+    "diamond_center": [
+      64,
+      46
+    ],
+    "emblem_box": [
+      0,
+      0,
+      128,
+      128
+    ]
+  },
+  "icon-256.png": {
+    "width": 256,
+    "height": 256,
+    "diamond_center": [
+      128,
+      92
+    ],
+    "emblem_box": [
+      0,
+      0,
+      256,
+      256
+    ]
+  },
+  "icon-512.png": {
+    "width": 512,
+    "height": 512,
+    "diamond_center": [
+      256,
+      184
+    ],
+    "emblem_box": [
+      0,
+      0,
+      512,
+      512
+    ]
+  },
+  "icon-1024.png": {
+    "width": 1024,
+    "height": 1024,
+    "diamond_center": [
+      512,
+      369
+    ],
+    "emblem_box": [
+      0,
+      0,
+      1024,
+      1024
+    ]
+  },
+  "01_screenshot_instant_scorecard_1280x800.png": {
+    "width": 1280,
+    "height": 800,
+    "diamond_center": [
+      82,
+      60
+    ],
+    "emblem_box": [
+      48,
+      36,
+      116,
+      104
+    ]
+  },
+  "02_screenshot_one_click_fix_diff_1280x800.png": {
+    "width": 1280,
+    "height": 800,
+    "diamond_center": [
+      82,
+      60
+    ],
+    "emblem_box": [
+      48,
+      36,
+      116,
+      104
+    ]
+  },
+  "03_screenshot_pro_batch_ci_unlock_1280x800.png": {
+    "width": 1280,
+    "height": 800,
+    "diamond_center": [
+      82,
+      60
+    ],
+    "emblem_box": [
+      48,
+      36,
+      116,
+      104
+    ]
+  },
+  "marquee_promo_1400x560.png": {
+    "width": 1400,
+    "height": 560,
+    "diamond_center": [
+      145,
+      145
+    ],
+    "emblem_box": [
+      55,
+      80,
+      235,
+      260
+    ]
+  },
+  "small_promo_440x280.png": {
+    "width": 440,
+    "height": 280,
+    "diamond_center": [
+      62,
+      59
+    ],
+    "emblem_box": [
+      24,
+      32,
+      100,
+      108
+    ]
+  },
+  "og_social_preview_1200x630.png": {
+    "width": 1200,
+    "height": 630,
+    "diamond_center": [
+      130,
+      115
+    ],
+    "emblem_box": [
+      60,
+      65,
+      200,
+      205
+    ]
+  }
+}

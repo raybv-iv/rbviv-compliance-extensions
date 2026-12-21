@@ -4,7 +4,7 @@ Tags: accessibility, wcag, woocommerce, eu-ai-act, json-ld
 Requires at least: 6.2
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 2.3.0
+Stable tag: 2.3.1
 License: GPLv2 or later
 
 Audit WooCommerce & WordPress pages in <1s for WCAG 2.2 AA, EU EAA, EU AI Act Art. 50, and /.well-known/ucp AI-Checkout leaks with 1-click fixes.

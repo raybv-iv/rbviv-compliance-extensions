@@ -1,4 +1,4 @@
-# Microsoft Edge Add-ons (Partner Center) — Official v2.3.0 Store Listing
+# Microsoft Edge Add-ons (Partner Center) — Official v2.3.1 Store Listing
 
 ## Buyer Headline
 **Enterprise Storefront Compliance & AI-Checkout Readiness Scorecard for Commerce & QA Teams**
@@ -7,7 +7,7 @@
 Instant <1s Graded A-F WCAG 2.2 AA, EU EAA, EU AI Act & /.well-known/ucp scorecard with 1-click ready-to-paste remediation diffs.
 
 ## Why Merchants, Engineers & Compliance Teams Install on Day One
-Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV Storefront Compliance & AI-Checkout Auditor for Microsoft Edge (`v2.3.0`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
+Every unpatched storefront leaks revenue twice: autonomous AI shopping agents drop carts when `/.well-known/ucp` and `Offer` JSON-LD are incomplete, while European Accessibility Act (EN 301 549 / WCAG 2.2 AA), ADA Title III, and EU AI Act Article 50 enforcement exposes merchants to preventable statutory demands. **RBVIV Storefront Compliance & AI-Checkout Auditor for Microsoft Edge (`v2.3.1`)** turns a 3-week manual audit into an interactive `<1s` scorecard with ready-to-paste production diffs.
 
 - Tailored for enterprise Microsoft Edge commerce, legal-ops, and QA workflows evaluating production releases before sign-off.
 - Clear `Free Preview: X of 3 Local Audits Used` meter with unlimited sample-mode training for onboarding QA analysts.

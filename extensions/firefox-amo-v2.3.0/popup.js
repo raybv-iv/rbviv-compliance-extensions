@@ -1,4 +1,4 @@
-// RBVIV Storefront Auditor v2.3.0 — Zero Cold Blank Screen Interactive Popup Controller
+// RBVIV Storefront Auditor v2.3.1 — Zero Cold Blank Screen Interactive Popup Controller
 (function () {
   'use strict';
 

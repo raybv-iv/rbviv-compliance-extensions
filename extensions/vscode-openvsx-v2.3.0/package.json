@@ -2,7 +2,7 @@
   "name": "rbviv-vscode-mcp-compliance-auditor",
   "displayName": "EAA, WCAG 2.2, EU AI Act & AI-Checkout Storefront Auditor",
   "description": "Audit JSX/HTML/Liquid/PHP templates for WCAG 2.2 AA, EU EAA, EU AI Act Art. 50 & /.well-known/ucp AI-Checkout leaks in <1s with 1-click ready-to-paste diffs.",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "publisher": "rbviv-systems",
   "license": "MIT",
   "icon": "media/icon-128.png",

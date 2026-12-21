@@ -14,7 +14,7 @@ function activate(context) {
     if (!activePanel) {
       activePanel = vscode.window.createWebviewPanel(
         'rbvivComplianceScorecard',
-        'RBVIV Storefront Auditor v2.3.0',
+        'RBVIV Storefront Auditor v2.3.1',
         vscode.ViewColumn.Beside,
         { enableScripts: true }
       );

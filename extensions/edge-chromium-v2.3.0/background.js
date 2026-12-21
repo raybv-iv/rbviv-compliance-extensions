@@ -1,4 +1,4 @@
-// RBVIV Storefront Auditor v2.3.0 — Minimal MV3 Service Worker / Background Script
+// RBVIV Storefront Auditor v2.3.1 — Minimal MV3 Service Worker / Background Script
 (function () {
   'use strict';
 
@@ -11,7 +11,7 @@
     if (extApi.storage && extApi.storage.local) {
       extApi.storage.local.get(['rbvivFreeAuditsUsed'], (res) => {
         if (!res || typeof res.rbvivFreeAuditsUsed !== 'number') {
-          extApi.storage.local.set({ rbvivFreeAuditsUsed: 0, rbvivVersion: '2.3.0' });
+          extApi.storage.local.set({ rbvivFreeAuditsUsed: 0, rbvivVersion: '2.3.1' });
         }
       });
     }
