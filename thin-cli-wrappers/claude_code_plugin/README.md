@@ -1,6 +1,6 @@
 # RBVIV Systems — Claude Code Remote Intelligence Plugin
 
-Zero-secret thin customer wrapper for **RBVIV Systems** (`ops@rbviv-x402.workers.dev`).
+Zero-secret thin customer wrapper for **RBVIV Systems** (`290066404+raybv-iv@users.noreply.github.com`).
 
 ## Hosted Endpoints
 

@@ -118,7 +118,7 @@ class RBVIV_EAA_AI_Checkout_Auditor_Plugin_V230 {
                     <li><a href="https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor" target="_blank" rel="noopener noreferrer">Apify Store Batch Crawl ($0.025/page full WooCommerce catalog)</a></li>
                     <li><a href="https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp" target="_blank" rel="noopener noreferrer">Base USDC x402 Live MCP API ($0.015/call CI/CD gate)</a></li>
                     <li><a href="https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html" target="_blank" rel="noopener noreferrer">Free Interactive Agent Readiness &amp; Fee Calculator</a></li>
-                    <li><a href="mailto:ops@rbviv-x402.workers.dev?subject=Turnkey%20Storefront%20Remediation">Fixed-Fee Turnkey B2B WooCommerce Remediation</a></li>
+                    <li><a href="https://github.com/raybv-iv/raybv-iv/issues?subject=Turnkey%20Storefront%20Remediation">Fixed-Fee Turnkey B2B WooCommerce Remediation</a></li>
                 </ul>
             </section>
             <div id="rbviv-wp-toast" class="rbviv-toast" hidden>Copied ready-to-paste fix to clipboard!</div>

@@ -1,6 +1,6 @@
 # Atlassian Marketplace (Jira Cloud Dashboard Gadgets) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `riskpulse-executive-gadget-for-jira-v2.0.0 (@rbviv-systems/riskpulse-executive-gadget-for-jira)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 02 — Pure-Forge Atlassian Executive Gadget (0% Atlassian Commission to $1,000,000)
 
@@ -30,7 +30,7 @@ VPs of Engineering, Program Directors, and Chief Compliance Officers should not 
 | 5x5 Likelihood x Impact Matrix (`0-100` Score) | Up to 10 Jira Users | Unlimited Dashboards & Filters | Cross-Program PMO Dashboards | Automated Release Gate (`$0.015`) |
 | SLA Breach & Penalty Exposure Rollup | Included | `BREACHED` / `24H` / `72H` Buckets | Multi-Currency Exposure Rollups | Pair With CreditShield for JSM |
 | Blockers-by-Epic Inward Link RAG Scorer | Included | Blocked Story-Point Rollups | Executive Board CSV / MD Export | [B2B Cost Recovery Hub](https://raybv-iv.github.io/b2b-cost-recovery-calculators/) |
-| Pricing & Activation (`0%` Cut to `$1M`) | `$0.00` via Atlassian Marketplace | `$15/mo` flat + `$0.75/user/mo` | `$0.35` down to `$0.20/user/mo` | `ops@rbviv-x402.workers.dev` |
+| Pricing & Activation (`0%` Cut to `$1M`) | `$0.00` via Atlassian Marketplace | `$15/mo` flat + `$0.75/user/mo` | `$0.35` down to `$0.20/user/mo` | `290066404+raybv-iv@users.noreply.github.com` |
 
 ## Core Capabilities & Technical Feature Breakdown
 1. **5x5 Compliance & Delivery Risk Heatmap:** Maps active Jira issues across Likelihood (`1-5`) and Impact (`1-5`) into `CRITICAL`, `HIGH`, `MODERATE`, and `LOW` zones with a single deterministic `0-100` Portfolio Risk Index.
@@ -62,7 +62,7 @@ VPs of Engineering, Program Directors, and Chief Compliance Officers should not 
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Vendor `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Vendor `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Pre-Flight Automated Verification:** Run `node scripts/verifyManifest.js && node --test tests/riskpulse.test.js` (confirm exit `0` and zero external egress).
 3. **Forge Deploy & Eligibility Check:** Run `forge register riskpulse-executive-gadget-for-jira`, `forge deploy --environment production`, and `forge eligibility -e production`.
 4. **Partner Portal Submission (`$0.00` Fee):** Enroll in **Forge 0% Revenue Share**, upload `PRICING_TIERS.json`, attach `PRIVACY_EULA_SLA.md` and `v2.3.0` gallery images, and submit under **Jira Dashboard Gadgets / Reporting**.
@@ -72,7 +72,7 @@ VPs of Engineering, Program Directors, and Chief Compliance Officers should not 
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `jira-dashboard-gadget`, `risk-heatmap`, `executive-reporting`, `epic-blockers`, `sla-exposure`, `atlassian-forge`, `runs-on-atlassian`

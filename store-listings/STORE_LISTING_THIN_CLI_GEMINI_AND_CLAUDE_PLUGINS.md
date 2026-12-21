@@ -1,6 +1,6 @@
 # Gemini CLI Extensions, Google Connected Console & Claude Code Plugin Directory — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `rbviv-regulatory-compliance-mcp v1.3.0 / Storefront v2.3.0 (customer-gemini-cli-extension + customer-claude-plugin)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 07 & Track 12 — Thin Remote HTTPS CLI & Agent Connector Funnels ($0.00 Fee, 0 Bytes Backend Source Shipped)
 
@@ -34,7 +34,7 @@ Terminal-first AI engineers, quant researchers, and regulatory counsel using **G
 
 ## Core Capabilities & Technical Feature Breakdown
 1. **Native Gemini CLI Extension (`gemini-extension.json` + `GEMINI.md`):** Pre-wires `httpUrl: "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp"` and compact grounding instructions so Gemini CLI selects the exact regulatory tool without hallucinating flags.
-2. **Native Claude Code & Desktop Plugin (`.claude-plugin/plugin.json`):** Configures `type: "http"` remote MCP transport under `rbviv-regulatory-compliance` with clean author attribution (`RBVIV Systems`, `ops@rbviv-x402.workers.dev`).
+2. **Native Claude Code & Desktop Plugin (`.claude-plugin/plugin.json`):** Configures `type: "http"` remote MCP transport under `rbviv-regulatory-compliance` with clean author attribution (`RBVIV Systems`, `290066404+raybv-iv@users.noreply.github.com`).
 3. **Google Connected Console & Anthropic Connector OAuth 2.1 Spec (`2025-11-25`):** Exposes dual protected-resource discovery (`/.well-known/oauth-protected-resource` and `/.well-known/oauth-protected-resource/mcp`), RFC 7591 dynamic client registration, `S256` PKCE, Google outbound CIDR allowlisting, and strict `readOnlyHint: true` / `destructiveHint: false` tool annotations.
 4. **KV-Cache-Friendly `<2 KB` Deterministic Responses:** Strips noisy HTML boilerplate on Cloudflare's edge before returning concise regulatory findings, copyable remediation diffs, and SHA-256 verification hashes.
 5. **100% Anti-Copy Thin-Client Design:** **Zero lines of proprietary scraping, parsing, or scoring backend code ship inside the public CLI repositories** — both packages are pure 20-line HTTPS configuration funnels pointing to private `RBVIV Systems` edge workers.
@@ -44,7 +44,7 @@ Terminal-first AI engineers, quant researchers, and regulatory counsel using **G
 - **Free Preview Cap:** Unlimited `<1s` health/sample schema calls + **3 live preview queries per day per IP** so developers experience real SEC EDGAR, openFDA, and Storefront UCP value in 10 seconds.
 - **Frictionless Metered Monetization:**
   - **Base USDC `x402` Pay-Per-Call:** `$0.015 / call` (`HTTP 402 Payment Required` auto-negotiated by `x402`-aware agents) at https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp
-  - **Prepaid Bearer API Key:** `$15.00` for `1,200` calls (`$0.0125/call`) via `ops@rbviv-x402.workers.dev`
+  - **Prepaid Bearer API Key:** `$15.00` for `1,200` calls (`$0.0125/call`) via `290066404+raybv-iv@users.noreply.github.com`
   - **High-Volume Batch Crawls:** `$0.025/page` to `$0.10/event` via https://apify.com/rbviv-systems.
 
 ## Security, Zero-Data-Retention Privacy & Anti-Copy Posture
@@ -60,7 +60,7 @@ Terminal-first AI engineers, quant researchers, and regulatory counsel using **G
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity & Anti-Copy Gate:** Author `RBVIV Systems` | Email `ops@rbviv-x402.workers.dev` | Hub `https://github.com/raybv-iv` | Confirm `0` backend implementation files exist inside `customer-gemini-cli-extension` or `customer-claude-plugin` (`0` PII, `0` dead root URLs).
+1. **Studio Identity & Anti-Copy Gate:** Author `RBVIV Systems` | Email `290066404+raybv-iv@users.noreply.github.com` | Hub `https://github.com/raybv-iv` | Confirm `0` backend implementation files exist inside `customer-gemini-cli-extension` or `customer-claude-plugin` (`0` PII, `0` dead root URLs).
 2. **Protocol & Schema Gate:** Run `pytest -v tests/test_public_profile_kit.py` and verify `https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp` passes `MCP 2025-11-25` OAuth 2.1 S256 PKCE, `HEAD`/`OPTIONS` CORS, and dual conflicting payment-header `402` checks.
 3. **Directory & Connected Console Publish (`$0.00` Fee):** Tag public thin-client repos on `https://github.com/raybv-iv` with `gemini-cli-extension` and `claude-plugin`, register `GOOGLE_CONNECTED_CONSOLE_AND_CLAUDE_CONNECTOR_SPEC.json`, and attach `v2.3.0` OpenGraph & gallery assets.
 
@@ -69,7 +69,7 @@ Terminal-first AI engineers, quant researchers, and regulatory counsel using **G
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `gemini-cli-extension`, `claude-code-plugin`, `mcp-2025-11-25`, `x402-micropayments`, `sec-edgar-mcp`, `openfda-510k`, `wcag-ucp-auditor`

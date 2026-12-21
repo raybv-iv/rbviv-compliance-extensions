@@ -1,6 +1,6 @@
 # Shopify App Store & Custom B2B Distribution — Official v2.3.0 Dual-Engine Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `wholesaleguard-shopify-b2b-validator-v1.2.5 + 0%-Cut Shopify UCP/ACP Agent-Checkout App` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 03 & Track 12 — Shopify Functions Edge B2B Validator & UCP/ACP AI-Checkout Suite ($0 Custom Install -> 0% Cut to $1M Post-$24 House Money)
 
@@ -41,7 +41,7 @@ Shopify Plus and B2B wholesale merchants bleed margin from two directions: (1) r
 
 ## Transparent Pricing Tiers & `$0.00` Day-1 Capital Discipline
 - **Strict `$0.00` Day-1 Capital Discipline -> House-Money Public Unlock:**
-  - **Phase 1 (Immediate Day-1 `$0.00` Launch):** Deployed immediately at **`$0.00` upfront cost** via Shopify Partner **Custom Distribution** single-merchant install links for direct B2B merchant onboarding, development stores, and Southeast e-commerce audit clients (`mailto:ops@rbviv-x402.workers.dev`).
+  - **Phase 1 (Immediate Day-1 `$0.00` Launch):** Deployed immediately at **`$0.00` upfront cost** via Shopify Partner **Custom Distribution** single-merchant install links for direct B2B merchant onboarding, development stores, and Southeast e-commerce audit clients (`https://github.com/raybv-iv/raybv-iv/issues`).
   - **Phase 2 (`>= $24.00` House-Money Public App Store Unlock):** The one-time **`$19.00 USD` Shopify App Store public registration fee** is governed by `house-money-24usd-unlock-automator-v2.0.0` (triggered automatically once realized portfolio profit clears `>= $24.00`), unlocking public App Store distribution at **0% Shopify revenue share on the first `$1,000,000 USD`** in lifetime gross app revenue!
 - **Transparent Merchant Tiers (`$0.00/month` Vendor Hosting Forever):**
   - **Development Stores & `<1s` Simulator:** `$0.00/month`
@@ -60,7 +60,7 @@ Shopify Plus and B2B wholesale merchants bleed margin from two directions: (1) r
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Partner `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Partner `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Pre-Flight Test Gate:** Run `node --test tests/*.test.js` (confirm MOQ, case-pack, EU VAT/EIN checksum, PO-Box regex, and UCP manifest validators exit `0`).
 3. **Day-1 `$0.00` Custom Deploy:** Run `shopify app deploy` and generate `$0` Custom Distribution install links for immediate B2B client installs.
 4. **Post-`$24` House-Money Public App Store Submit:** Upon `>= $24.00` realized house-money confirmation, pay the one-time `$19` App Store registration, enroll in **0% Revenue Share (first $1M)**, configure `$19/mo` Starter & `$49/mo` B2B Plus in `Shopify App Pricing`, attach `v2.3.0` gallery assets, and click **Submit for Review**.
@@ -70,7 +70,7 @@ Shopify Plus and B2B wholesale merchants bleed margin from two directions: (1) r
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `shopify-functions`, `shopify-b2b`, `wholesale-moq`, `checkout-validation`, `ucp-agent-checkout`, `eu-vat-validation`, `european-accessibility-act`

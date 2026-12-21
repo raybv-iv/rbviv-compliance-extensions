@@ -1,6 +1,6 @@
 # Atlassian Marketplace (Atlassian Rovo, Jira & Confluence Cloud) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `RovoShield Pure-Forge App #5 (forge-rovoshield-jqlmigrator-and-21cfr11-suite-v2.1.0)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 02 — Pure-Forge Atlassian App #5 (0% Atlassian Commission to $1,000,000)
 
@@ -62,7 +62,7 @@ Enterprise CISOs want to unlock Atlassian Rovo AI Search and Rovo Agents across 
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Publisher `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Publisher `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Automated Test & Manifest Gate:** Run `node scripts/verifyManifest.js && node --test tests/forge_suite.test.js` (confirm `redactForRovoIndex` & `redactHandler` pass 100% with zero external domains).
 3. **Standalone Forge Registration:** Register dedicated Pure-Forge App ARI `rovoshield-ai-dlp-for-jira`, run `forge deploy -e production`, and confirm `forge eligibility -e production` passes.
 4. **Partner Portal Publish (`$0.00` Fee):** Enroll in **Forge 0% Revenue Share**, configure progressive `Paid via Atlassian` tiers, upload `v2.3.0` V-prism screenshots, and publish under **Security & Rovo AI**.
@@ -72,7 +72,7 @@ Enterprise CISOs want to unlock Atlassian Rovo AI Search and Rovo Agents across 
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `atlassian-rovo`, `ai-guardrails`, `pii-redaction`, `pci-dss`, `secret-scanning`, `atlassian-forge`, `runs-on-atlassian`

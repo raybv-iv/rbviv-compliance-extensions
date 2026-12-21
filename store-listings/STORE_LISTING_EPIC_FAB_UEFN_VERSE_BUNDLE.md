@@ -1,6 +1,6 @@
 # Epic Games Fab Marketplace (UEFN Source Assets — Verse Gameplay Systems) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `fab-uefn-verse-3system-source-bundle-v2.0.0 (3 Modular Persistable Verse Systems for UEFN)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 06 — Epic Games Fab UEFN Source Assets ($0.00 Listing Fee, 88% Net Creator Revenue Share)
 
@@ -29,7 +29,7 @@ Top-earning Unreal Editor for Fortnite (UEFN) creator islands win Discover engag
 | `01_tycoon_persistence_and_rebirth` | Architecture Spec & Math Preview | Full `.verse` Source + Commercial Island Rights | Multi-Developer Studio License | Custom Season Economy Balancing |
 | `02_custom_verse_ui_upgrade_shop` | `1280x800` Canvas UI Gallery Preview | Full Programmatic `canvas` Modal Source | Multi-Developer Studio License | Custom Branded HUD Theme Pack |
 | `03_elo_round_matchmaking_and_leaderboard` | ELO Variance Balance Preview | Full 5-Phase State Machine + HUD Source | Multi-Developer Studio License | Tournament Telemetry Integration |
-| Automated `test_verse_bundle.py` Verifier | Summary Metrics | Full Local Balance & Overflow Test Suite | Full Test Suite + Priority Support | `ops@rbviv-x402.workers.dev` |
+| Automated `test_verse_bundle.py` Verifier | Summary Metrics | Full Local Balance & Overflow Test Suite | Full Test Suite + Priority Support | `290066404+raybv-iv@users.noreply.github.com` |
 | Epic Fab Creator Economics (`$0` Fee) | Zero-Leak Funnel | **88% Net Creator Keep (`$34.32` Net)** | **88% Net Creator Keep (`$104.72` Net)** | 100% Direct Retainer |
 
 ## Core Capabilities & Technical Feature Breakdown
@@ -58,7 +58,7 @@ Top-earning Unreal Editor for Fortnite (UEFN) creator islands win Discover engag
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity & Anti-Copy Gate:** Publisher `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | Hub `https://github.com/raybv-iv` | Confirm `.verse` source files are **not** pushed to public GitHub repos (`0` PII).
+1. **Studio Identity & Anti-Copy Gate:** Publisher `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | Hub `https://github.com/raybv-iv` | Confirm `.verse` source files are **not** pushed to public GitHub repos (`0` PII).
 2. **Pre-Upload Test Gate:** Run `pytest -v tests/test_verse_bundle.py` (confirm 64-bit overflow clamps, ELO K-factor convergence, minimum-variance team splits, and Verse syntax checks exit `0`).
 3. **Epic Fab Portal Publish (`$0.00` Fee):** Open Fab Publisher Portal -> **Create Listing -> UEFN -> Source Assets (Verse)**, upload the 3-system Verse package, set `$39.00` Personal / `$119.00` Professional pricing, toggle the **AI-Assisted Workflow Transparency** tag accurately, attach `v2.3.0` `1920x1080` / `1280x800` V-prism gallery cards, and click **Publish**.
 
@@ -67,7 +67,7 @@ Top-earning Unreal Editor for Fortnite (UEFN) creator islands win Discover engag
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `epic-fab`, `uefn-verse`, `fortnite-creative`, `tycoon-persistence`, `verse-canvas-ui`, `elo-matchmaking`, `game-economy`

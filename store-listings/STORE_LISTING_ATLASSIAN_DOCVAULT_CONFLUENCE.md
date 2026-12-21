@@ -1,6 +1,6 @@
 # Atlassian Marketplace (Confluence Cloud) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `docvault-ai-compliance-for-confluence-v2.0.0 (@rbviv-systems/docvault-ai-compliance-for-confluence)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 02 — Pure-Forge Atlassian App #3 (0% Atlassian Commission to $1,000,000)
 
@@ -62,7 +62,7 @@ Engineering and AI governance teams already write model cards, risk assessments,
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Vendor `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Vendor `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Pre-Deploy Verification:** Execute `node scripts/verifyManifest.js && node --test tests/docvault.test.js` (confirm 100% green tests and zero external permissions).
 3. **Forge Deploy & Badge Check:** Run `forge register docvault-ai-compliance-for-confluence`, `forge deploy --environment production`, and `forge eligibility -e production`.
 4. **Atlassian Partner Portal Submission:** Enroll in **0% Pure-Forge Revenue Share**, load `PRICING_TIERS.json`, attach `PRIVACY_EULA_SLA.md` and `v2.3.0` gallery screenshots, and publish under **Confluence Document Management & Compliance**.
@@ -72,7 +72,7 @@ Engineering and AI governance teams already write model cards, risk assessments,
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `confluence-cloud`, `eu-ai-act`, `iso-42001`, `annex-iv`, `atlassian-forge`, `runs-on-atlassian`, `ai-governance`, `sha256-audit`

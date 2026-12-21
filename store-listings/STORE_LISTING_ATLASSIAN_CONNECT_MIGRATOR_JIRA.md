@@ -1,6 +1,6 @@
 # Atlassian Marketplace (Jira Cloud Reports) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `connect-migrator-reports-for-jira-v2.0.0 (@rbviv-systems/connect-migrator-reports-for-jira)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 02 — Pure-Forge Atlassian App #1 (0% Atlassian Commission to $1,000,000)
 
@@ -30,7 +30,7 @@ Atlassian Connect descriptors (`atlassian-connect.json` and shared-secret JWT pl
 | Live Workflow, Webhook & Custom-Field Scan | Full Site (Up to 10 Users Free) | Unlimited Projects & Workflows | Unlimited Multi-Project Governance | Cross-Instance Portfolio Audit |
 | 4-Tier Forge vs. Connect Classification | Included | Included + Weekly Drift Alerts | 52-Week Rolling Forge Storage Ledger | Custom Forge Cutover Blueprint |
 | Formula-Safe RFC 4180 CSV & SHA-256 Packet | Watermarked Eval Digest | Full Change-Board Export | Signed Audit & Procurement Dossier | Counsel & CAB Sign-Off Support |
-| Pricing & Activation Path | `$0.00` via Atlassian Marketplace | `$15/mo` flat + `$0.85/user/mo` | `$0.45` down to `$0.16/user/mo` | [Forced-Migration Hub](https://raybv-iv.github.io/forced-migration-2027-calculators/) / `ops@rbviv-x402.workers.dev` |
+| Pricing & Activation Path | `$0.00` via Atlassian Marketplace | `$15/mo` flat + `$0.85/user/mo` | `$0.45` down to `$0.16/user/mo` | [Forced-Migration Hub](https://raybv-iv.github.io/forced-migration-2027-calculators/) / `290066404+raybv-iv@users.noreply.github.com` |
 
 ## Core Capabilities & Technical Feature Breakdown
 1. **Connect EoL Blast-Radius Engine (`0-100` Readiness Score):** Cross-references every installed Jira Cloud app key against live workflow descriptors, post-functions, transition conditions, validators, webhook subscriptions, custom field types, and dashboard gadgets.
@@ -63,7 +63,7 @@ Atlassian Connect descriptors (`atlassian-connect.json` and shared-secret JWT pl
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Vendor `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | Public Hub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` personal PII).
+1. **Studio Identity Gate:** Vendor `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | Public Hub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` personal PII).
 2. **Pre-Deploy Automated Checks:** Run `node scripts/verifyManifest.js && node --test tests/app.test.js` (confirm exit `0`, `0` external domains, `0` Connect modules).
 3. **Forge Production Registration:** Execute `forge register connect-migrator-reports-for-jira`, `forge deploy --environment production`, and `forge eligibility -e production` to lock in the automatic **Runs on Atlassian** trust badge.
 4. **Partner Portal Submission (`$0.00` Day-1 Outlay):** Enable **Paid via Atlassian** in Developer Console, enroll in **Forge 0% Revenue Share (up to $1M)**, upload `PRICING_TIERS.json`, attach the `v2.3.0` V-prism visual gallery assets, and submit under **Jira Reports**.
@@ -73,7 +73,7 @@ Atlassian Connect descriptors (`atlassian-connect.json` and shared-secret JWT pl
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `atlassian-forge`, `connect-migration-2027`, `jira-reports`, `runs-on-atlassian`, `workflow-governance`, `change-management`, `zero-egress`

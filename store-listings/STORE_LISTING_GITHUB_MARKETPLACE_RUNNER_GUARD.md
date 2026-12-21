@@ -1,6 +1,6 @@
 # GitHub Marketplace (GitHub Apps & Actions Security) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `github-marketplace-security-runner-guard v2.3.0 (@rbviv-systems/github-marketplace-security-runner-guard)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 09 — GitHub Marketplace Stateless Security & Runner App ($0.00 Listing Fee, 95% Publisher Keep, 2-Workflow Preview Cap)
 
@@ -61,7 +61,7 @@ Platform engineering and DevSecOps leads face two recurring GitHub operational f
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Publisher `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | GitHub Org/User `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Publisher `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | GitHub Org/User `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Pre-Flight Unit Test Gate:** Run `node --test tests/githubApp.test.js` (confirm webhook HMAC validation, 2-workflow preview cap, security-config attachment, and runner deprecation Check Run tests exit `0`).
 3. **GitHub Marketplace Submission (`$0.00` Fee):** Load `marketplace-listing.json` plans (`$0` / `$29` / `$99`), verify `marketplace_purchase` webhook handler, attach `PRIVACY_POLICY.md` and `v2.3.0` V-prism gallery assets, and submit under **Security & Continuous Integration**.
 
@@ -70,7 +70,7 @@ Platform engineering and DevSecOps leads face two recurring GitHub operational f
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `github-marketplace`, `code-security-configuration`, `self-hosted-runners`, `secret-scanning`, `devsecops`, `github-actions`, `sarif`

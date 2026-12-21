@@ -13,7 +13,7 @@ Audit WooCommerce & WordPress pages in <1s for WCAG 2.2 AA, EU EAA, EU AI Act Ar
 
 * **Zero Cold Blank Screen:** Click **Try Instant Sample Storefront Audit** right after activation to preview a Graded A-F Risk & AI-Checkout Revenue-Leak Scorecard in `<1s`.
 * **1-Click Copyable Fixes:** Copy ready-to-paste `Product` / `LocalBusiness` JSON-LD, WCAG 2.2 AA ARIA patches, EU AI Act Art. 50 notices, and `/.well-known/ucp` AI shopping manifests.
-* **Scale On Demand:** Run full-catalog crawls via [Apify Store (`$0.025/page`)](https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor), CI/CD checks via [Base USDC `x402` (`$0.015/call`)](https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp), check exposure on the [Free Readiness Calculator](https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html), or book [Turnkey B2B Remediation](mailto:ops@rbviv-x402.workers.dev?subject=Turnkey%20Storefront%20Remediation).
+* **Scale On Demand:** Run full-catalog crawls via [Apify Store (`$0.025/page`)](https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor), CI/CD checks via [Base USDC `x402` (`$0.015/call`)](https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp), check exposure on the [Free Readiness Calculator](https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html), or book [Turnkey B2B Remediation](https://github.com/raybv-iv/raybv-iv/issues?subject=Turnkey%20Storefront%20Remediation).
 
 == Screenshots ==
 

@@ -1,6 +1,6 @@
 # Raycast Store, Garmin Connect IQ Store & Amazon Fire TV Appstore — Official v2.3.0 Ecosystem Suite Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `garmin-firetv-dec31-obsidian-raycast-unity-suite-v2.0.0 (Raycast MCP Funnel + Garmin Connect IQ + Fire TV Dec 31 SBAP)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 09 — Developer Command-Bar Funnel & Hardware/Wearable Micro-Monopoly Suite ($0.00 Day-1 Outlay Across All 3 Stores)
 
@@ -57,7 +57,7 @@ High-conversion software distribution pairs frictionless developer discovery wit
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Publisher `RBVIV Systems` (`rbviv-systems`) | Support `ops@rbviv-x402.workers.dev` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Publisher `RBVIV Systems` (`rbviv-systems`) | Support `290066404+raybv-iv@users.noreply.github.com` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Pre-Flight Test Gate:** Run `node --test obsidian-raycast-and-unity-editor-tools/tests/tools.test.js`, Monkey C build verification, and Fire TV D-pad headless test suite.
 3. **December 31, 2026 Priority Portal Sequence (`$0.00` Total Fee):**
    - **Step A (Deadline <= 2026-12-31):** Submit `firetv-sbap-dec31-cutoff-telemetry-app` in Amazon Developer Console and enroll in **Small Business Accelerator Program (80/20 + 10% AWS Credits)** before the Jan 1, 2027 cutoff.
@@ -69,7 +69,7 @@ High-conversion software distribution pairs frictionless developer discovery wit
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `raycast-extension`, `mcp-inspector`, `x402-usdc`, `garmin-connect-iq`, `monkey-c-datafield`, `amazon-fire-tv`, `vega-os`

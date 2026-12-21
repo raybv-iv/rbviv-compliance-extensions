@@ -1,6 +1,6 @@
 # JetBrains Marketplace (IntelliJ IDEA, WebStorm, PyCharm, PhpStorm & Rider) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `ide-extensions-vscode-and-jetbrains-v2.0.0 (Plugin ID: dev.rbviv.compliance.inspector)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 03 — JetBrains Marketplace Kotlin IDE Inspector ($0.00 Vendor Upload Fee + Own-Commerce Pro & Live x402 MCP)
 
@@ -61,7 +61,7 @@ Full-stack commerce and AI engineers working in IntelliJ IDEA, WebStorm, PyCharm
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Vendor `RBVIV Systems` | Email `ops@rbviv-x402.workers.dev` | Vendor URL `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Vendor `RBVIV Systems` | Email `290066404+raybv-iv@users.noreply.github.com` | Vendor URL `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Automated Build & Parity Test Gate:** Run `node --test` structural/rule parity suite and `./gradlew buildPlugin` -> verify `build/distributions/jetbrains-compliance-inspector-2.0.0.zip` (`sinceBuild="242"`).
 3. **JetBrains Marketplace Portal Upload (`$0.00` Fee):** Sign into `https://plugins.jetbrains.com`, upload `dev.rbviv.compliance.inspector`, attach `PRIVACY_POLICY.md` and `v2.3.0` `1280x800` V-prism screenshots, and publish under **Code Quality & Web Development**.
 
@@ -70,7 +70,7 @@ Full-stack commerce and AI engineers working in IntelliJ IDEA, WebStorm, PyCharm
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `jetbrains-plugin`, `intellij-idea`, `webstorm`, `pycharm`, `wcag-2-2`, `eu-ai-act`, `mcp-inspector`, `ucp-checkout`

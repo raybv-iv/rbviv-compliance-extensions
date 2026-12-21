@@ -1,6 +1,6 @@
 # Amazon Kindle Direct Publishing (KDP Print + Kindle + Virtual Voice) & Google Play Books — Official v2.3.0 3-Book Catalog Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `kdp-1299-regulatory-engineering-3book-catalog-v2.1.0 (22,636 Verified Technical Words Across 3 Volumes)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 06 & Play #12 — Multi-Rail $12.99 Technical Engineering Book Catalog Cross-Linked to All 6 Live Calculator Hubs
 
@@ -42,7 +42,7 @@ CTOs, staff software engineers, e-commerce architects, and compliance leads drow
    - Marketcall Pay-Per-Call Hub: https://raybv-iv.github.io/marketcall-paypercall-calculators/
    - Special Situations Command Center: https://raybv-iv.github.io/special-situations-command-center/
    - State Regulatory Fee Calculator Hub: https://raybv-iv.github.io/state-regulatory-fee-calculators/
-4. **Direct Software & B2B Retainer Escalation:** Chapters conclude with live workflows connecting readers to `https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp` (`$0.015/call`), `https://apify.com/rbviv-systems` (`30` PPE Actors), and turnkey B2B engineering (`mailto:ops@rbviv-x402.workers.dev`).
+4. **Direct Software & B2B Retainer Escalation:** Chapters conclude with live workflows connecting readers to `https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp` (`$0.015/call`), `https://apify.com/rbviv-systems` (`30` PPE Actors), and turnkey B2B engineering (`https://github.com/raybv-iv/raybv-iv/issues`).
 
 ## Transparent Pricing Tiers & `$0.00` Day-1 Capital Discipline
 - **Day-1 `$0.00` Publishing & ISBN Economics:** `$0.00` upload fee on both Amazon KDP (using free KDP-assigned print ISBNs) and Google Play Books Partner Center; `$0.00` inventory risk via print-on-demand; `$0.00` audiobook narration cost via Virtual Voice & Google Auto-Narration.
@@ -52,7 +52,7 @@ CTOs, staff software engineers, e-commerce architects, and compliance leads drow
   - **Companion Audiobooks:** `$5.99` Kindle+ Virtual Voice / `$6.99` Google Play Auto-Narrated.
 
 ## Security, Zero-Data-Retention Privacy & Anti-Copy Posture
-- **Zero Personal PII & Zero-EXIF Imprint Hygiene:** Published strictly under imprint / author **`RBVIV Systems`** (`ops@rbviv-x402.workers.dev`); all `1600x2560` cover PNG/SVGs and interior PDFs contain zero EXIF chunks, zero author machine paths, and zero personal metadata.
+- **Zero Personal PII & Zero-EXIF Imprint Hygiene:** Published strictly under imprint / author **`RBVIV Systems`** (`290066404+raybv-iv@users.noreply.github.com`); all `1600x2560` cover PNG/SVGs and interior PDFs contain zero EXIF chunks, zero author machine paths, and zero personal metadata.
 - **Accurate KDP AI-Disclosure & Technical Disclaimer:** Includes transparent KDP portal AI-assisted text/cover disclosure flags (`kdp_and_google_play_metadata.json`) and clear engineering-workbook scope disclaimers (technical compliance tooling guide, not individualized legal representation).
 - **Anti-Copy Funnel Posture:** Books teach architectural patterns and statutory checklists while keeping RBVIV Systems' live scraping/scoring backends private behind metered `x402` and Apify endpoints.
 
@@ -64,7 +64,7 @@ CTOs, staff software engineers, e-commerce architects, and compliance leads drow
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Imprint Identity Gate:** Author / Publisher Imprint `RBVIV Systems` | Contact `ops@rbviv-x402.workers.dev` | Hub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` personal PII on cover or copyright page; private owner W-9 tax interview stays strictly inside Amazon's encrypted backend tax dashboard).
+1. **Studio Imprint Identity Gate:** Author / Publisher Imprint `RBVIV Systems` | Contact `290066404+raybv-iv@users.noreply.github.com` | Hub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` personal PII on cover or copyright page; private owner W-9 tax interview stays strictly inside Amazon's encrypted backend tax dashboard).
 2. **Automated Manuscript & EPUB 3 Gate:** Run `python3 compile_kdp_catalog.py && pytest -v tests/test_kdp_catalog.py` (confirm all 3 volumes total `22,636` words, `mimetype` first-entry uncompressed OCF rule passes, and `1600x2560` covers validate).
 3. **Owner 60-Second KDP Tax Interview & Multi-Rail Upload (`$0.00` Fee):**
    - Complete the 60-second Amazon KDP tax/payout interview (`https://kdp.amazon.com`).
@@ -76,7 +76,7 @@ CTOs, staff software engineers, e-commerce architects, and compliance leads drow
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `amazon-kdp`, `eu-ai-act-book`, `european-accessibility-act`, `wcag-2-2-handbook`, `model-context-protocol`, `x402-micropayments`, `regulatory-engineering`

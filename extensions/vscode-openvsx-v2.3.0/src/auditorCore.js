@@ -4,7 +4,7 @@ const CONVERSION_LINKS = {
   apifyBatch: 'https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor',
   x402Mcp: 'https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp',
   readinessCalc: 'https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html',
-  turnkeyMailto: 'mailto:ops@rbviv-x402.workers.dev?subject=Turnkey%20Storefront%20Remediation'
+  turnkeyMailto: 'https://github.com/raybv-iv/raybv-iv/issues?subject=Turnkey%20Storefront%20Remediation'
 };
 
 const SAMPLE_REPORT = {

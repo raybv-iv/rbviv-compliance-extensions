@@ -1,6 +1,6 @@
 # Atlassian Marketplace (Jira Service Management Cloud) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `creditshield-sla-credits-for-jsm-v1.2.5 (creditshield-sla-credits-for-jsm)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 02 — Pure-Forge Atlassian App #2 (0% Atlassian Commission to $1,000,000)
 
@@ -64,7 +64,7 @@ Native Jira Service Management (JSM) timers track whether an individual ticket m
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Publisher `RBVIV Systems` | Contact `ops@rbviv-x402.workers.dev` | Hub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Publisher `RBVIV Systems` | Contact `290066404+raybv-iv@users.noreply.github.com` | Hub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Pre-Flight Verification:** Run `node scripts/verifyManifest.js && node --test tests/*.test.js` (`16/16` unit and integration tests passing, zero egress verified).
 3. **Forge CLI Registration & Eligibility:** Run `forge register "CreditShield - SLA Credits for JSM"`, `forge deploy -e production`, and confirm `forge eligibility -e production` outputs `eligible for the Runs on Atlassian program`.
 4. **Partner Portal Publish (`$0.00` Fee):** Enable `Paid via Atlassian`, configure `PRICING_TIERS.json`, attach `PRIVACY_AND_SECURITY.md`, `EULA_AND_SLA.md`, and the `v2.3.0` screenshot gallery, and submit under **IT & Helpdesk / Reporting & Charts**.
@@ -74,7 +74,7 @@ Native Jira Service Management (JSM) timers track whether an individual ticket m
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `jira-service-management`, `sla-credits`, `atlassian-forge`, `runs-on-atlassian`, `msp-billing`, `four-eyes-sox`, `breach-reconciliation`

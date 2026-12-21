@@ -1,6 +1,6 @@
 # Figma Community (Design + Dev Mode) & Framer Marketplace — Official v2.3.0 Dual-Dip Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `figma-and-framer-creator-dual-dip-suite-v2.0.0 (rbviv-eaa-token-validator-v2 + rbviv-trustcenter-kit)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 03 — Figma Community & Framer Creator Dual-Dip Suite ($0.00 Listing Fee, 100% Product + 50% Recurring SaaS Referral)
 
@@ -57,7 +57,7 @@ Auto-fix Figma WCAG 2.2 AA/AAA contrast & 24x24px targets into CSS/Tailwind toke
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Creator `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Creator `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Pre-Publish Unit Test Gate:** Run `node --test` inside `figma-eaa-token-validator/tests` and `framer-trustcenter-dual-dip-pack/tests` (confirm AA/AAA math, `24x24px` target rules, and `?via=rbviv-systems` remix URL tests exit `0`).
 3. **Figma Community Publish (`$0.00` Fee):** Import `figma-eaa-token-validator/manifest.json` (`editorType: ["figma", "dev"]`), attach `v2.3.0` `1920x960` / `1280x800` V-prism cover & screenshots, and publish.
 4. **Framer Marketplace Publish (`$0.00` Fee):** Submit `framer-trustcenter-dual-dip-pack` (`framer.json`) with Polar checkout + Dub `?via=rbviv-systems` tracking link under **B2B SaaS / Compliance**.
@@ -67,7 +67,7 @@ Auto-fix Figma WCAG 2.2 AA/AAA contrast & 24x24px targets into CSS/Tailwind toke
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `figma-plugin`, `figma-dev-mode`, `framer-template`, `design-tokens`, `wcag-2-2-aa`, `european-accessibility-act`, `eu-ai-act`, `trust-center`

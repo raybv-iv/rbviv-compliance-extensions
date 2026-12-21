@@ -8,7 +8,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const EXPECTED_MCP = "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp";
 const EXPECTED_APIFY = "https://apify.com/rbviv-systems";
 const EXPECTED_VENDOR = "RBVIV Systems";
-const EXPECTED_EMAIL = "ops@rbviv-x402.workers.dev";
+const EXPECTED_EMAIL = "290066404+raybv-iv@users.noreply.github.com";
 const CREDENTIAL_LEAK_RE = /(api[_-]?key|client[_-]?secret|hmac[_-]?secret|"secret"\s*:|bearer\s+[a-z0-9]|ghp_[a-z0-9]|sk-[a-z0-9])/i;
 
 test("Gemini CLI extension manifest is zero-secret and points to remote MCP + Apify", () => {

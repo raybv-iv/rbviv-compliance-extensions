@@ -52,7 +52,7 @@ class RBVIV_Sample_Data_V230 {
                 'apify'   => 'https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor',
                 'x402'    => 'https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp',
                 'calc'    => 'https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html',
-                'turnkey' => 'mailto:ops@rbviv-x402.workers.dev?subject=Turnkey%20Storefront%20Remediation',
+                'turnkey' => 'https://github.com/raybv-iv/raybv-iv/issues?subject=Turnkey%20Storefront%20Remediation',
             ),
         );
     }

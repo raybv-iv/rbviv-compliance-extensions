@@ -6,7 +6,7 @@ This thin client extension connects Gemini CLI directly to the hosted **RBVIV Sy
 
 - **Hosted MCP Server (Streamable HTTP `2025-11-25`):** `https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp`
 - **Pay-Per-Event Batch Actors:** `https://apify.com/rbviv-systems`
-- **Support & Enterprise Licensing:** `ops@rbviv-x402.workers.dev`
+- **Support & Enterprise Licensing:** `290066404+raybv-iv@users.noreply.github.com`
 
 ## Usage Notes
 

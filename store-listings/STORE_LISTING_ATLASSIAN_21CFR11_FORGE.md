@@ -1,6 +1,6 @@
 # Atlassian Marketplace (Jira Cloud Regulated Life Sciences & GxP) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `GxPSign 21CFR11 Pure-Forge App #7 (forge-rovoshield-jqlmigrator-and-21cfr11-suite-v2.1.0)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 02 — Pure-Forge Atlassian App #7 (0% Atlassian Commission to $1,000,000)
 
@@ -62,7 +62,7 @@ MedTech, Biotech, SaMD (Software as a Medical Device), and Pharmaceutical qualit
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Vendor `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Vendor `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Pre-Flight Automated Tests:** Run `node scripts/verifyManifest.js && node --test tests/forge_suite.test.js` (confirm `verify21CfrPart11Signature` & `gxpHandler` pass all positive, self-sign rejection, and mutation-detection assertions).
 3. **Forge Registration & Eligibility:** Register `gxpsign-21cfr11-compliance-for-jira`, deploy with `forge deploy -e production`, and verify `forge eligibility -e production`.
 4. **Partner Portal Publish (`$0.00` Fee):** Enroll in **0% Pure-Forge Revenue Share**, configure GxP pricing bands, attach `v2.3.0` visual assets, and submit under **Workflow & Quality Management**.
@@ -72,7 +72,7 @@ MedTech, Biotech, SaMD (Software as a Medical Device), and Pharmaceutical qualit
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `21-cfr-part-11`, `fda-compliance`, `gxp-validation`, `electronic-signatures`, `medtech-samd`, `atlassian-forge`, `runs-on-atlassian`

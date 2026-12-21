@@ -1,7 +1,7 @@
 # Turnkey `$0`-Fee 10-Channel API & MCP Syndication Storefront Guide (`v2.3.0`)
 
 - **Updated:** `2026-12-18`
-- **Publisher / Studio:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | [https://github.com/raybv-iv](https://github.com/raybv-iv))
+- **Publisher / Studio:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | [https://github.com/raybv-iv](https://github.com/raybv-iv))
 - **Primary Live Production Gateway:** [https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp](https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp) (Health: [https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/health](https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/health))
 - **Day-1 Out-of-Pocket Listing Fee Across All 10 Channels:** **`$0.00`** (`100%` zero upfront registration fee, zero personal PII, zero backend source code leaked)
 
@@ -119,7 +119,7 @@ description: Query deterministic SEC EDGAR filings, openFDA 510(k) predicate lin
 ---
 # RBVIV Systems — Regulatory, Special-Situations & B2B Compliance MCP Skill (`v2.3.0`)
 
-- **Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv`)
+- **Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv`)
 - **Primary Streamable HTTP MCP Endpoint (`2025-11-25`):** `https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp`
 - **Zero-Charge Health & Discovery:** `https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/health` | `https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/.well-known/oauth-authorization-server`
 - **Batch Apify MCP Escalation (30 PPE Actors):** `https://mcp.apify.com?actors=rbviv-systems/sec-edgar-openfda-mcp,rbviv-systems/wcag-eaa-storefront-auditor,rbviv-systems/sec-special-situations-arbitrage,rbviv-systems/cftc-cot-and-event-rule-clashes,rbviv-systems/ipv4-arin-pre-escrow-hygiene`

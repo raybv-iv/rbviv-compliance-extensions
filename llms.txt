@@ -1,6 +1,6 @@
 # RBVIV Storefront & Regulatory Compliance Suite v2.3.0
 
-> Machine-readable discovery & Universal Commerce Protocol (UCP / ACP) manifest for autonomous AI shopping, procurement, and regulatory compliance agents. Published by RBVIV Systems (ops@rbviv-x402.workers.dev).
+> Machine-readable discovery & Universal Commerce Protocol (UCP / ACP) manifest for autonomous AI shopping, procurement, and regulatory compliance agents. Published by RBVIV Systems (290066404+raybv-iv@users.noreply.github.com).
 
 ## Canonical Endpoints & SKUs
 - Storefront Repository Slug: raybv-iv/rbviv-compliance-extensions

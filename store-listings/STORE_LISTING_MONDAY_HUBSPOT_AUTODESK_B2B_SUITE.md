@@ -1,6 +1,6 @@
 # monday.com App Marketplace, HubSpot App Marketplace & Autodesk App Store — Official v2.3.0 B2B Plugin Suite Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `monday-github-hubspot-autodesk-b2b-plugins-v2.0.0 (3 Zero-Commission B2B Forced-Migration & Compliance Apps)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 09 — Zero-Fee & Zero-Commission B2B Marketplace Suite ($0.00 Listing Fee Across monday.com, HubSpot & Autodesk)
 
@@ -61,7 +61,7 @@ Operations directors, RevOps architects, and BIM engineering managers hate payin
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Publisher `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Publisher `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Automated Multi-Suite Test Gate:** Run `node --test monday-subitem-audit-exporter/tests/monday.test.js`, `node --test hubspot-2027-v4-property-migrator/tests/hubspot.test.js`, and `pytest autodesk-revit-autocad-batch-addin/tests/test_autodesk_bundle.py` (confirm 100% pass).
 3. **Zero-Fee Portal Submissions (`$0.00` Total Outlay):**
    - Deploy `monday-subitem-audit-exporter` via `mapps code:push` and submit in monday Developer Center (`0%` fee to `$200k`).
@@ -73,7 +73,7 @@ Operations directors, RevOps architects, and BIM engineering managers hate payin
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `monday-marketplace`, `hubspot-2027-migration`, `autodesk-revit`, `iso-19650`, `soc2-audit-export`, `zero-commission-b2b`, `autocad-purge`

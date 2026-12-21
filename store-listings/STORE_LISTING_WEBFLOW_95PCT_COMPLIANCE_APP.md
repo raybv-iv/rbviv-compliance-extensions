@@ -1,6 +1,6 @@
 # Webflow Marketplace (Apps & 95%-Share Commerce Templates) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `webflow-95pct-steam-epic-utility-and-crossengine-tools-v2.1.0 (Webflow 95%-Keep Compliance & AI-Checkout Suite)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 03 — Webflow Marketplace ($0.00 Submission Fee, 95% Net Creator Share + 50% Year-1 Hosting Referral)
 
@@ -41,7 +41,7 @@ Webflow agencies and enterprise marketing teams love visual canvas velocity, yet
 
 ## Transparent Pricing Tiers & `$0.00` Day-1 Capital Discipline
 - **Day-1 `$0.00` Fee & 95% Dual-Dip Economics:** `$0.00` Webflow Marketplace submission cost; **95% net creator revenue share** on Webflow Marketplace template/kit sales (`$79.00` list = **`$75.05` net keep per sale**) plus **50% Year-1 Webflow site-plan hosting referral commission** on referred client workspaces.
-- **Free App Funnel & Preview Cap:** `$0.00` Designer App install with unlimited `<1s` sample demo and a **3-page local Designer audit cap**, converting agencies cleanly into `$0.015/call` `x402` publish webhooks (`https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp`), `$0.025/page` Apify full-site crawls, and fixed-fee turnkey B2B Webflow remediation (`mailto:ops@rbviv-x402.workers.dev`).
+- **Free App Funnel & Preview Cap:** `$0.00` Designer App install with unlimited `<1s` sample demo and a **3-page local Designer audit cap**, converting agencies cleanly into `$0.015/call` `x402` publish webhooks (`https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp`), `$0.025/page` Apify full-site crawls, and fixed-fee turnkey B2B Webflow remediation (`https://github.com/raybv-iv/raybv-iv/issues`).
 
 ## Security, Zero-Data-Retention Privacy & Anti-Copy Posture
 - **100% Client-Side Designer Inspection:** Unpublished Webflow Designer canvases, staging layouts, and CMS draft items are inspected strictly in memory with zero external storage.
@@ -56,7 +56,7 @@ Webflow agencies and enterprise marketing teams love visual canvas velocity, yet
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Creator `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Creator `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Pre-Flight Automated Tests:** Run `pytest -v` on `webflow_steam_crossengine.py` & plugin unit suites (confirm 95% dual-dip math, `$124` house-money lock on `$100` desktop stores, and DOM audit rules exit `0`).
 3. **Webflow Marketplace Submission (`$0.00` Fee):** Submit the Webflow Designer v2 App bundle and `$79` Compliant Commerce CMS Template in Webflow Creator Portal, attach `PRIVACY_POLICY.md` and `v2.3.0` `1280x800` / `1320x560` V-prism gallery assets, and wire PartnerStack/Webflow `50%` hosting referral attribution.
 
@@ -65,7 +65,7 @@ Webflow agencies and enterprise marketing teams love visual canvas velocity, yet
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `webflow-app`, `webflow-ecommerce`, `wcag-2-2-aa`, `european-accessibility-act`, `eu-ai-act`, `ucp-ai-checkout`, `agency-compliance`

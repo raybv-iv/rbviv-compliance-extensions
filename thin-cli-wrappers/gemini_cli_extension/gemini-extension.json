@@ -4,7 +4,7 @@
   "description": "Zero-secret Gemini CLI thin customer extension connecting remotely to RBVIV Systems SEC EDGAR / FDA 510(k) x402 MCP and Apify PPE Storefront.",
   "author": {
     "name": "RBVIV Systems",
-    "email": "ops@rbviv-x402.workers.dev",
+    "email": "290066404+raybv-iv@users.noreply.github.com",
     "url": "https://apify.com/rbviv-systems"
   },
   "license": "MIT",
@@ -19,6 +19,6 @@
   "links": {
     "mcpEndpoint": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp",
     "apifyStorefront": "https://apify.com/rbviv-systems",
-    "support": "mailto:ops@rbviv-x402.workers.dev"
+    "support": "https://github.com/raybv-iv/raybv-iv/issues"
   }
 }

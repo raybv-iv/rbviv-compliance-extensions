@@ -1,6 +1,6 @@
 # Snowflake Marketplace (Snowflake Native App Framework v2) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `roleshield-snowflake-native-app-v1.2.5 (ROLESHIELD_PKG, manifest_version: 2)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 02 — Snowflake Marketplace Native App ($0.00/mo Provider Compute, Capacity-Drawdown Ready)
 
@@ -30,7 +30,7 @@ Snowflake security and data-platform teams accumulate hundreds of custom roles, 
 | Live `ACCOUNT_USAGE` Role Graph Traversal | Top 25 Roles (14-Day Trial Cap) | Unlimited Roles, Users & Grants | Unlimited Roles, Users & Grants | Multi-Org Snowflake Estates |
 | Transitive `ACCOUNTADMIN` & MFA Gap Radar | Included | Included + Unused Grant Diffs | Included + Weekly Scheduled Task | Custom Policy Invariants |
 | 1-Click Least-Privilege SQL & SHA-256 Audit | Trial Preview | Full SQL + SOC 2 / ISO 27001 CSV | Full SQL + Annual Savings (`$600` Off) | Private Listing Offer |
-| Billing & Compute Architecture | `$0` Consumer Warehouse Credits | Snowflake Capacity / Stripe Express | Snowflake Capacity Drawdown | `ops@rbviv-x402.workers.dev` |
+| Billing & Compute Architecture | `$0` Consumer Warehouse Credits | Snowflake Capacity / Stripe Express | Snowflake Capacity Drawdown | `290066404+raybv-iv@users.noreply.github.com` |
 
 ## Core Capabilities & Technical Feature Breakdown
 1. **Transitive RBAC Privilege-Escalation Graph Engine (Snowpark Python 3.11):** Builds a directed graph across `GRANTS_TO_ROLES` and `GRANTS_TO_USERS` to uncover multi-hop escalation paths reaching `ACCOUNTADMIN`, `SECURITYADMIN`, `ORGADMIN`, or `SYSADMIN`.
@@ -60,7 +60,7 @@ Snowflake security and data-platform teams accumulate hundreds of custom roles, 
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** Provider `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** Provider `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | GitHub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Automated Unit Test Gate:** Run `python3 -m unittest discover -s tests -v` (confirm RBAC graph traversal, MFA detector, and manifest schema tests exit `0`).
 3. **Owner Provider Studio KYC Gate (`$0.00` Fee):** Complete 60-second **Snowsight -> Marketplace -> Provider Studio** profile & **Stripe Express** payout activation.
 4. **Deploy & Submit Listing:** Run `snow app deploy` and `snow app version create v1_2_5`, attach `ROLESHIELD_PKG` in Provider Studio with `14-day Limited Trial` + `$350/mo` (`$3,600/yr`) pricing and `v2.3.0` gallery assets, and click **Submit for Approval**.
@@ -70,7 +70,7 @@ Snowflake security and data-platform teams accumulate hundreds of custom roles, 
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `snowflake-native-app`, `rbac-security`, `privilege-escalation`, `snowpark-python`, `streamlit-snowsight`, `soc2-access-review`, `zero-egress`

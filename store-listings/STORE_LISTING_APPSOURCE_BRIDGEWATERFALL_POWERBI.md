@@ -1,6 +1,6 @@
 # Microsoft Marketplace (AppSource — Transactable Power BI Custom Visual) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `bridgewaterfall-powerbi-visual-v1.2.5 (bridgeWaterfallPro8F4A2C91E7B04D12, API v5.9.0)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 02 — Microsoft AppSource Power BI Visual (97% Developer Revenue Share, Private .pbiviz Binary)
 
@@ -50,7 +50,7 @@ Power BI's built-in waterfall chart cannot render intermediate P&L subtotal pill
 ## Security, Zero-Data-Retention Privacy & Anti-Copy Posture
 - **Zero External Egress (`"privileges": []`):** Visually and statically verified by Microsoft AppSource certification — zero `WebAccess` privileges, zero cookies, zero external telemetry, and zero financial P&L numbers ever leave the customer's Power BI tenant.
 - **Zero Client-Side Secret Exposure:** Entitlement verification uses Microsoft's native `IVisualLicenseManager` platform token rather than embedded client-side API secrets.
-- **Enterprise Support SLA:** 1-business-day engineering response via `ops@rbviv-x402.workers.dev`.
+- **Enterprise Support SLA:** 1-business-day engineering response via `290066404+raybv-iv@users.noreply.github.com`.
 
 ## Visual Merchandising & v2.3.0 Storefront Gallery Mapping
 - `01_screenshot_instant_scorecard_1280x800.png` — **Instant `<1s` Graded `A-F` Scorecard & Risk Breakdown (`1280x800`):** 2x-supersampled zero-EXIF dark-slate (`#0B101B`) interface preview displaying live severity filter pills, quantified financial/regulatory exposure, and zero-blank-screen sample telemetry.
@@ -60,7 +60,7 @@ Power BI's built-in waterfall chart cannot render intermediate P&L subtotal pill
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity & Anti-Copy Gate:** Publisher `RBVIV Systems` | Support `ops@rbviv-x402.workers.dev` | Confirm `raybv-iv/bridgewaterfall-powerbi-visual` remains **Private** (`0` public `.pbiviz` binaries on GitHub Releases, `0` PII).
+1. **Studio Identity & Anti-Copy Gate:** Publisher `RBVIV Systems` | Support `290066404+raybv-iv@users.noreply.github.com` | Confirm `raybv-iv/bridgewaterfall-powerbi-visual` remains **Private** (`0` public `.pbiviz` binaries on GitHub Releases, `0` PII).
 2. **Automated Build & Unit Test Gate:** Run `npm test && npx pbiviz package` (confirm `capabilities.json` `"privileges": []`, `apiVersion: "5.9.0"`, and `IVisualLicenseManager` evaluation-mode tests pass).
 3. **Partner Center Account Gate (`$0.00` Fee):** Complete owner Tax/Payout onboarding in Microsoft Partner Center (`https://partner.microsoft.com/dashboard` — note: commercial Marketplace AppSource transactable offers cost `$0.00`, whereas consumer `$19` Windows MS Store remains separately gated on `>= $24.00` house money).
 4. **AppSource Offer Publish:** Create **Power BI Visual** transactable offer, upload private `bridgeWaterfallPro8F4A2C91E7B04D12.pbiviz`, configure `bridgewaterfall_pro_monthly` (`$4`), `bridgewaterfall_pro_annual` (`$36`), and `bridgewaterfall_site_license` (`$4,800`), check **Request Power BI Certification**, attach `v2.3.0` gallery assets, and click **Publish**.
@@ -70,7 +70,7 @@ Power BI's built-in waterfall chart cannot render intermediate P&L subtotal pill
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `power-bi-visual`, `appsource`, `waterfall-chart`, `variance-bridge`, `ibcs-fpa`, `p-and-l`, `power-bi-certified`

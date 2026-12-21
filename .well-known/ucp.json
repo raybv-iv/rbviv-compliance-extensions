@@ -2,7 +2,7 @@
   "ucp_version": "2026-12",
   "merchant": {
     "name": "RBVIV Systems",
-    "contact": "ops@rbviv-x402.workers.dev",
+    "contact": "290066404+raybv-iv@users.noreply.github.com",
     "repo_slug": "raybv-iv/rbviv-compliance-extensions",
     "llms_txt_path": "/llms.txt",
     "ucp_manifest_path": "/.well-known/ucp.json"

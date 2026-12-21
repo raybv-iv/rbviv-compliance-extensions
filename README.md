@@ -2,7 +2,7 @@
 
 <p><img src="assets/icon.svg" width="64" height="64" alt="RBVIV Systems V-Prism Logo"></p>
 
-- **Studio:** RBVIV Systems (`ops@rbviv-x402.workers.dev`)
+- **Studio:** RBVIV Systems (`290066404+raybv-iv@users.noreply.github.com`)
 - **Thin-Client OpenVSX / VS Code Extension (`.vsix`):** Download `rbviv-regulatory-mcp-1.3.0.vsix` from [Latest Release](https://github.com/raybv-iv/rbviv-compliance-extensions/releases).
 
 ## Live Cloud Endpoints & Interactive Diagnostics

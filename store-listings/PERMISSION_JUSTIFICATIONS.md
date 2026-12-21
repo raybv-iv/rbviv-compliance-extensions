@@ -23,4 +23,4 @@
 ## 4. Transparent Monetization Disclosure
 - **Sample Demo Mode:** Unlimited & free forever.
 - **Local Active Audits:** 3 free local audits included out of the box.
-- **Optional Pro Scaling Links:** Clearly labeled outbound links to `https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor` (`$0.025/page`), `https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp` (`$0.015/call` Base USDC `x402`), `https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html` (free calculator), and `mailto:ops@rbviv-x402.workers.dev?subject=Turnkey%20Storefront%20Remediation` (fixed-fee turnkey B2B engineering).
+- **Optional Pro Scaling Links:** Clearly labeled outbound links to `https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor` (`$0.025/page`), `https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp` (`$0.015/call` Base USDC `x402`), `https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html` (free calculator), and `https://github.com/raybv-iv/raybv-iv/issues?subject=Turnkey%20Storefront%20Remediation` (fixed-fee turnkey B2B engineering).

@@ -1,6 +1,6 @@
 # Cults3D, Printables Store & MakerWorld Digital 3D Crowdfunding — Official v2.3.0 Parametric CAD & STL Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `parametric-3d-crowdfund-cults3d-openscad-pack-v2.0.0 (5 Parametric .scad Customizers + Watertight 2-Manifold .stl Pack)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 06 — Zero-Fee Parametric 3D CAD & Functional STL Pack ($0.00 Upload Fee, 80% Cults3D / 90% MakerWorld Crowdfund Keep)
 
@@ -58,7 +58,7 @@ Fixed-size 3D models waste filament: a shop-vac hose reducer off by `1.5 mm`, an
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity & Bambu Guardrail Gate:** Designer `RBVIV Systems` | Contact `ops@rbviv-x402.workers.dev` | Hub `https://github.com/raybv-iv` | Confirm **MakerWorld Exclusive Cash Points toggle is OFF** (`0` PII).
+1. **Studio Identity & Bambu Guardrail Gate:** Designer `RBVIV Systems` | Contact `290066404+raybv-iv@users.noreply.github.com` | Hub `https://github.com/raybv-iv` | Confirm **MakerWorld Exclusive Cash Points toggle is OFF** (`0` PII).
 2. **Manifold & OpenSCAD Test Gate:** Run automated mesh verifier against `MESH_WATERTIGHT_RECEIPT.json` (`5/5` `watertight_2_manifold: true` across all `162,084` combined triangles).
 3. **Multi-Store `$0.00` Upload Sequence:**
    - Upload all 5 `.scad` + default `.stl` bundles to **Cults3D** (`$4.99` individual / `$14.99` 5-pack, check parametric CAD disclosure accurately).
@@ -69,7 +69,7 @@ Fixed-size 3D models waste filament: a shop-vac hose reducer off by `1.5 mm`, an
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `openscad-parametric`, `cults3d`, `printables`, `gridfinity-compatible`, `psa-slab-stand`, `minipc-underdesk-mount`, `watertight-stl`

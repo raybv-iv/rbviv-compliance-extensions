@@ -1,7 +1,7 @@
 # Apify Store — Complete 30-Actor Pay-Per-Event Customer-Conversion Master Catalog (`v2.3.0`)
 
 - **Updated:** `2026-12-18`
-- **Publisher / Studio:** `RBVIV Systems` (`@rbviv-systems` | `ops@rbviv-x402.workers.dev` | [https://github.com/raybv-iv](https://github.com/raybv-iv))
+- **Publisher / Studio:** `RBVIV Systems` (`@rbviv-systems` | `290066404+raybv-iv@users.noreply.github.com` | [https://github.com/raybv-iv](https://github.com/raybv-iv))
 - **Companion Single-Call `x402` & OAuth 2.1 MCP (`$0.015`/call):** [https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp](https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp)
 - **Pricing Guardrail:** `PAY_PER_EVENT` across all 30 Actors (`isPPEPlatformUsagePaidByUser: false` — platform compute pass-through **OFF**; `apify-actor-start` `$0.00005` + SHA-256 deduplicated primary event with **Silver `-10%`** and **Gold `-20%`** automatic plan discounts)
 - **Zero-Config Console UX:** Every Actor ships with both `prefill` and `default` populated on primary inputs so clicking **Start** in Apify Console returns a structured **Executive Overview** table in `<5s`.
@@ -266,4 +266,4 @@
   - `special-situations-command-center`: https://raybv-iv.github.io/special-situations-command-center/ ([Agent Readiness](https://raybv-iv.github.io/special-situations-command-center/agent-readiness.html))
 - **Real-Time Single-Query Base USDC `x402` & OAuth 2.1 MCP (`$0.015`/call):** https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp
 - **Apify Hosted MCP Bridge (All 30 Actors):** `https://mcp.apify.com?actors=rbviv-systems/sec-edgar-openfda-mcp`
-- **Turnkey Enterprise Custom Feeds & B2B Remediation (`$1,500–$3,500`):** `mailto:ops@rbviv-x402.workers.dev`
+- **Turnkey Enterprise Custom Feeds & B2B Remediation (`$1,500–$3,500`):** `https://github.com/raybv-iv/raybv-iv/issues`

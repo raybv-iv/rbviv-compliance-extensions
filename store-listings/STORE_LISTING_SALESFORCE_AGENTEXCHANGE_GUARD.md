@@ -1,6 +1,6 @@
 # Salesforce AgentExchange & AppExchange (2GP Managed Package `rbvivcg`) — Official v2.3.0 Store Listing
 
-- **Studio Publisher:** `RBVIV Systems` (`ops@rbviv-x402.workers.dev` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
+- **Studio Publisher:** `RBVIV Systems` (`290066404+raybv-iv@users.noreply.github.com` | `https://github.com/raybv-iv` | `https://apify.com/rbviv-systems`)
 - **Canonical Package & Version:** `salesforce-agentexchange-compliance-guard-v2.0.0 (Namespace: rbvivcg, API v62.0)` (`Storefront Suite v2.3.0` — Verified `2026-12-18`)
 - **Portfolio Alignment:** Track 02 — Salesforce AgentExchange Compliance Guard ($0 Direct Enterprise Pilot -> Stage-3 $2,500 Revenue-Funded Security Review Queue)
 
@@ -30,7 +30,7 @@ Enterprises rolling out Salesforce Agentforce autonomous service and sales agent
 | Bulkified 200-Record Agentforce Prompt Guard | 3 Flows / 25 Eval Records | Up to 25 Agentforce / CRM Users | Up to 250 Agentforce / CRM Users | Unlimited Org Users & Flows |
 | Native Apex `Crypto.generateDigest` SHA-256 | Included | Included | Included + Custom Regex Rules | Full Multi-Org Audit Retention |
 | `WITH USER_MODE` & FLS/CRUD Compliance | Verified | Verified | Verified | Verified + Dedicated SLA |
-| Deployment & Capital-Disciplined Rail | `$0.00` Direct SFDX Pilot Install | `$1,490/yr` (`15%` PNR Checkout) | `$4,490/yr` (`15%` PNR Checkout) | `$11,900/yr` or `ops@rbviv-x402.workers.dev` |
+| Deployment & Capital-Disciplined Rail | `$0.00` Direct SFDX Pilot Install | `$1,490/yr` (`15%` PNR Checkout) | `$4,490/yr` (`15%` PNR Checkout) | `$11,900/yr` or `290066404+raybv-iv@users.noreply.github.com` |
 
 ## Core Capabilities & Technical Feature Breakdown
 1. **Bulkified Agentforce Invocable Prompt Guard (`AgentforceComplianceAction.executePromptGuard`):** Scrubs SSNs, 15-to-16-digit payment card PANs, bearer tokens, and cloud secrets across 200-record batches in one DML operation without hitting Apex CPU or SOQL governor limits.
@@ -41,7 +41,7 @@ Enterprises rolling out Salesforce Agentforce autonomous service and sales agent
 
 ## Transparent Pricing Tiers & `$0.00` Day-1 Capital Discipline
 - **Mandatory `$0.00` Day-1 Capital Gate (`SALESFORCE_999_SECURITY_FEE_GATE_NOTE.md` Enforced):**
-  - **Immediate Day-1 `$0.00` Enterprise Channel:** Distributed at **`$0.00` upfront fee** via direct 2GP subscriber install links for private B2B enterprise sandbox pilots and turnkey retainers (`mailto:ops@rbviv-x402.workers.dev`).
+  - **Immediate Day-1 `$0.00` Enterprise Channel:** Distributed at **`$0.00` upfront fee** via direct 2GP subscriber install links for private B2B enterprise sandbox pilots and turnkey retainers (`https://github.com/raybv-iv/raybv-iv/issues`).
   - **Stage-3 Revenue-Funded Public AppExchange Gate:** Because public commercial Salesforce AppExchange / AgentExchange ISV listings charge a **`$999.00 USD` upfront Security Review fee per attempt** (plus `15%` PNR ongoing share), public portal fee payment is strictly gated until settled cumulative net B2B plugin profit from our `$0`-fee marketplaces (`monday.com`, `HubSpot`, `Autodesk`, `GitHub`, `Atlassian Forge`, `AppSource`) reaches **`>= $2,500.00 USD`** alongside a 100% zero-finding OWASP ZAP + `sf scanner` pre-flight pass.
 - **Commercial Org Subscription Tiers (85% Net Keep Under 15% PNR Checkout, `$0.00/mo` Vendor Server Cost):**
   - **Starter Org (`<=25` users):** `$149.00 / org / month` (`$1,490 / year`)
@@ -61,7 +61,7 @@ Enterprises rolling out Salesforce Agentforce autonomous service and sales agent
 - `og_social_preview_1200x630.png` & `icon.svg` (`16px..1024px`) — **Cross-Portal Social & Vector Icon Kit:** Crisp geometric studio emblems for partner directories, Slack unfurls, and documentation hubs.
 
 ## Exact Portal Submission & Verification Checklist
-1. **Studio Identity Gate:** ISV Publisher `RBVIV Systems` | Security Contact `ops@rbviv-x402.workers.dev` | Hub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
+1. **Studio Identity Gate:** ISV Publisher `RBVIV Systems` | Security Contact `290066404+raybv-iv@users.noreply.github.com` | Hub `https://github.com/raybv-iv` | Apify `https://apify.com/rbviv-systems` (`0` PII).
 2. **Automated SFDX & Scanner Gate:** Run `node --test tests/validate_sfdx.test.js` and `sf scanner run --engine pmd,eslint,retire-js` (`0` critical/high findings, `0` external callouts).
 3. **Day-1 `$0.00` Direct Pilot Packaging:** Build 2GP version via `sf package version create --package "RBVIV AgentExchange Compliance Guard" --code-coverage` for `$0` direct customer sandbox/pilot installs.
 4. **Stage-3 Public AppExchange Unlock Gate:** Confirm `>= $2,500.00` realized net B2B plugin profit before authorizing the `$999.00` AppExchange Security Review submission under **AgentExchange / Security & Compliance** with `v2.3.0` gallery assets.
@@ -71,7 +71,7 @@ Enterprises rolling out Salesforce Agentforce autonomous service and sales agent
 - **Apify Store Batch Auditors (`$0.025/page`+):** https://apify.com/rbviv-systems
 - **Interactive Readiness & Regulatory Fee Calculators (`$0`):** https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/agent-readiness.html
 - **Studio Repository Hub:** https://github.com/raybv-iv
-- **Enterprise B2B Scope, DPA & Support Desk:** mailto:ops@rbviv-x402.workers.dev
+- **Enterprise B2B Scope, DPA & Support Desk:** https://github.com/raybv-iv/raybv-iv/issues
 
 ## High-Intent Marketplace Search Tags
 `salesforce-agentforce`, `agentexchange`, `appexchange-2gp`, `apex-pii-redaction`, `eu-ai-act`, `pci-dss`, `zero-egress`
